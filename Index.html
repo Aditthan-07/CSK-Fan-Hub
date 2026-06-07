@@ -1,0 +1,3277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chennai Super Kings | Official Fan Hub 2026</title>
+    <meta name="description" content="Official Chennai Super Kings Fan Hub - Updated 2026 Squad, IPL 2026 Season Stats, Player Profiles, Records, and Fan Tribute">
+    <meta name="keywords" content="CSK, Chennai Super Kings, IPL 2026, Cricket, MS Dhoni, Whistle Podu, Yellow Army, Ruturaj Gaikwad, Sanju Samson, Anshul Kamboj">
+    <link href="https://fonts.googleapis.com/css2?family=Arima+Madurai:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="./CSK Team Celebration.jpg">
+    <style>
+        :root {
+            --primary: #ffd700;
+            --primary-light: #fff9c4;
+            --secondary: #004ba0;
+            --dark: #1a1a1a;
+            --darker: #0d0d0d;
+            --light: #f8f9fa;
+            --light-gray: #e2e8f0;
+            --glass: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.15);
+            --transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            height: 100%;
+            background: linear-gradient(135deg, var(--darker), var(--dark));
+        }
+        body {
+            background: linear-gradient(135deg, var(--darker), var(--dark));
+            color: var(--light);
+            font-family: 'Arima Madurai', serif;
+            overflow-x: hidden;
+            line-height: 1.6;
+            font-size: 18px;
+            padding-top: 90px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+        }
+        h1, h2, h3, h4 {
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        h1 { font-size: clamp(2.2rem, 5vw, 3rem); }
+        h2 { font-size: clamp(1.8rem, 4vw, 2.2rem); }
+        h3 { font-size: 1.5rem; }
+        h4 { font-size: 1.3rem; }
+        .center-text {
+            text-align: center;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        section {
+            padding: 7rem 0;
+            position: relative;
+        }
+        #anthem {
+            padding-bottom: 0;
+        }
+        section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            opacity: 0.3;
+        }
+        header {
+            position: fixed;
+            width: 100%;
+            padding: 1rem 0;
+            z-index: 1000;
+            background: rgba(13, 13, 13, 0.95);
+            backdrop-filter: blur(10px);
+            transition: var(--transition);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            top: 0;
+            left: 0;
+        }
+        header.scrolled {
+            padding: 0.75rem 0;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 2rem;
+        }
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+        .logo span {
+            color: var(--primary);
+        }
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .logo-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 0.9rem;
+            align-items: center;
+            flex-wrap: nowrap;
+        }
+        nav ul li a {
+            color: var(--light-gray);
+            text-decoration: none;
+            font-weight: 500;
+            position: relative;
+            transition: var(--transition);
+            font-size: 0.97rem;
+            display: block;
+            white-space: nowrap;
+        }
+        nav ul li {
+            position: relative;
+        }
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: var(--transition);
+        }
+        nav ul li a:hover, nav ul li a.active {
+            color: white;
+        }
+        nav ul li a:hover::after, nav ul li a.active::after {
+            width: 100%;
+        }
+        .dropdown {
+            position: relative;
+        }
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: rgba(13, 13, 13, 0.98);
+            backdrop-filter: blur(10px);
+            min-width: 220px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            z-index: 1001;
+            padding: 0.5rem 0;
+            margin-top: 0.5rem;
+        }
+        .dropdown:hover .dropdown-menu,
+        .dropdown.active .dropdown-menu {
+            display: block;
+        }
+        .dropdown-menu li {
+            margin: 0;
+        }
+        .dropdown-menu a {
+            padding: 0.8rem 1.5rem;
+            font-size: 0.95rem;
+            white-space: nowrap;
+        }
+        .dropdown-menu a::after {
+            display: none;
+        }
+        .dropdown-menu a:hover {
+            background: rgba(255, 215, 0, 0.1);
+            color: var(--primary);
+        }
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+            z-index: 1001;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: var(--dark);
+        }
+        .btn-primary:hover {
+            background: var(--primary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+        }
+        .btn-outline {
+            background: transparent;
+            color: white;
+            border: 2px solid var(--primary);
+        }
+        .btn-outline:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-3px);
+        }
+        #hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: 4rem;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1612872087727-4c1f5c9330d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+        .hero-content {
+            flex: 1;
+            animation: fadeInUp 1s ease-out;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .hero-content h1 {
+            margin-bottom: 1.5rem;
+            background: linear-gradient(to right, var(--primary), var(--primary-light));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            position: relative;
+            display: inline-block;
+        }
+        .hero-content h1::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+        .hero-content p {
+            color: var(--light-gray);
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+        .hero-btns {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero-btns a {
+            color: white;
+        }
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            animation: fadeIn 1.5s ease-out;
+        }
+        .hero-image img {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            object-fit: cover;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border: 5px solid rgba(255, 215, 0, 0.2);
+            transform-style: preserve-3d;
+            transform: perspective(1000px) rotateY(-10deg) rotateX(5deg);
+            transition: var(--transition);
+        }
+        .hero-image:hover img {
+            transform: perspective(1000px) rotateY(0) rotateX(0) scale(1.02);
+            box-shadow: 0 30px 60px rgba(255, 215, 0, 0.3);
+        }
+        #history {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .history-container {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+        }
+        .history-img {
+            flex: 1;
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            transform-style: preserve-3d;
+            transform: perspective(1000px) rotateY(10deg);
+            transition: var(--transition);
+        }
+        #jersey .history-img {
+            transform: none;
+        }
+        #jersey .history-img:hover {
+            transform: none;
+        }
+        .history-img:hover {
+            transform: perspective(1000px) rotateY(0);
+        }
+        .history-img img {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+        .history-text {
+            flex: 1;
+        }
+        .history-text h3 {
+            margin-bottom: 1.5rem;
+            color: var(--light);
+            position: relative;
+            display: inline-block;
+        }
+        .history-text h3::after {
+            content: '';
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+        .history-text p {
+            margin-bottom: 1.5rem;
+            color: var(--light-gray);
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+        .achievements {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+            margin-top: 2rem;
+        }
+        .achievement {
+            background: rgba(255, 215, 0, 0.2);
+            padding: 0.6rem 1.2rem;
+            border-radius: 50px;
+            font-size: 0.95rem;
+            border: 1px solid rgba(255, 215, 0, 0.3);
+            color: var(--light);
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .achievement:hover {
+            background: rgba(255, 215, 0, 0.4);
+            transform: translateY(-3px);
+        }
+        .achievement i {
+            font-size: 1rem;
+        }
+        #leadership {
+            position: relative;
+        }
+        .leadership-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .leadership-card {
+            border-radius: 16px;
+            overflow: hidden;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            transition: var(--transition);
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            will-change: transform, opacity;
+            transform: translateZ(0);
+        }
+        .leadership-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            border-color: var(--primary);
+        }
+        .leadership-img-container {
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+        .leadership-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .leadership-card:hover .leadership-img {
+            transform: scale(1.05);
+        }
+        .leadership-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            z-index: 1;
+        }
+        .leadership-content {
+            padding: 2.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .leadership-content h3 {
+            margin-bottom: 0.8rem;
+            color: white;
+            font-size: 1.3rem;
+            text-align: center;
+        }
+        .leadership-content p {
+            color: var(--light-gray);
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            line-height: 1.7;
+            flex-grow: 1;
+            text-align: center;
+        }
+        .leadership-tenure {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            justify-content: center;
+        }
+        .tenure-tag {
+            background: rgba(255, 215, 0, 0.2);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            color: var(--light);
+            border: 1px solid rgba(255, 215, 0, 0.3);
+        }
+
+        #jersey {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .jersey-img {
+            flex: 1;
+            min-width: 0;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .jersey-img img {
+            width: 100%;
+            height: 100%;
+            max-height: 480px;
+            object-fit: contain;
+            display: block;
+        }
+        .jersey-partners {
+            flex: 1;
+            min-width: 0;
+            padding: 1rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+        .jersey-partners h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        .jersey-partners .partner-item {
+            font-size: 0.85rem;
+            line-height: 1.5;
+            color: var(--light-gray);
+            background: rgba(255,215,0,0.07);
+            border-left: 3px solid var(--primary);
+            padding: 0.4rem 0.75rem;
+            border-radius: 0 6px 6px 0;
+        }
+        .jersey-partners .partner-item strong {
+            display: block;
+            color: var(--light);
+            font-size: 0.8rem;
+            margin-bottom: 0.15rem;
+        }
+        .jersey-partners .partner-description {
+            font-size: 0.8rem;
+            color: var(--light-gray);
+            line-height: 1.6;
+            margin-top: 0.4rem;
+        }
+        .jersey-highlight {
+            margin-top: 3rem;
+        }
+        .jersey-highlight h4 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        .jersey-highlight p {
+            color: var(--light-gray);
+            margin-bottom: 1rem;
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        .jersey-highlight .video-container {
+            margin-top: 1rem;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+        .jersey-highlight blockquote {
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+        .reel-caption {
+            background: var(--glass);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-top: 2.5rem;
+            border-left: 4px solid var(--primary);
+            font-style: italic;
+            color: var(--light-gray);
+        }
+        .video-player {
+            width: 100%;
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        #dhoni {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 6px;
+            background-color: var(--primary);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -3px;
+        }
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -17px;
+            background-color: white;
+            border: 4px solid var(--primary);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        .left {
+            left: 0;
+        }
+        .right {
+            left: 50%;
+        }
+        .right::after {
+            left: -16px;
+        }
+        .timeline-content {
+            padding: 20px 30px;
+            background-color: var(--glass);
+            position: relative;
+            border-radius: 6px;
+            border: 1px solid var(--glass-border);
+        }
+        .timeline-content h4 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        .timeline-content p {
+            color: var(--light-gray);
+            margin-bottom: 0.5rem;
+        }
+        .dhoni-video {
+            margin-top: 3rem;
+            text-align: center;
+        }
+        #image-gallery {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+        .gallery-item {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            transition: var(--transition);
+            aspect-ratio: 4/5;
+            cursor: pointer;
+            will-change: transform, opacity;
+            transform: translateZ(0);
+        }
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 215, 0, 0.2);
+        }
+        .gallery-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .gallery-item:hover .gallery-img {
+            transform: scale(1.1);
+        }
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.3));
+            padding: 1.5rem;
+            color: white;
+            transform: translateY(20px);
+            opacity: 0;
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1), opacity 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        .gallery-overlay h4 {
+            margin-bottom: 0.5rem;
+            color: #ffffff;
+            font-weight: 600;
+            text-shadow:
+                0 0 8px rgba(0, 0, 0, 0.6),
+                0 2px 4px rgba(0, 0, 0, 0.5);
+            background: rgba(0, 0, 0, 0.3);
+            padding: 6px 10px;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        .gallery-overlay p {
+            font-size: 0.9rem;
+            color: var(--light-gray);
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.9);
+            animation: fadeIn 0.3s;
+        }
+        .modal-content {
+            display: block;
+            margin: auto;
+            width: 80%;
+            max-width: 700px;
+            max-height: 80%;
+            object-fit: contain;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: zoom 0.3s ease-in-out;
+            opacity: 0;
+            animation-fill-mode: forwards;
+        }
+        @keyframes zoom {
+            0% {
+                transform: translate(-50%, -50%) scale(0.8);
+                opacity: 0;
+            }
+            100% {
+                transform: translate(-50%, -50%) scale(1);
+                opacity: 1;
+            }
+        }
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .close:hover,
+        .close:focus {
+            color: var(--primary);
+            text-decoration: none;
+            cursor: pointer;
+        }
+        #squad {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .role-section {
+            margin-bottom: 4rem;
+        }
+        .role-section h3 {
+            margin-bottom: 2rem;
+            color: var(--primary);
+            text-align: center;
+            font-size: 1.8rem;
+            padding: 0.5rem;
+            border-radius: 8px;
+            display: inline-block;
+        }
+        .players-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        .player-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 1rem;
+            text-align: center;
+            transition: var(--transition);
+            cursor: default;
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            will-change: transform, opacity;
+            transform: translateZ(0);
+        }
+        .player-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.2);
+        }
+        .player-card img {
+            width: 100%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 0.5rem;
+        }
+        .player-card span {
+            display: block;
+            font-weight: 500;
+            color: var(--light);
+            margin-bottom: 0.5rem;
+        }
+        .overseas {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.2rem 0.5rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+        }
+        .player-description {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: static;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 8px;
+            padding: 1rem;
+            max-width: none;
+            z-index: 1;
+            margin-top: 0.5rem;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            font-size: 0.9rem;
+            color: var(--light-gray);
+            line-height: 1.4;
+            min-height: 120px;
+            flex-grow: 1;
+        }
+        .player-description h5 {
+            color: var(--primary);
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            text-align: center;
+        }
+        .player-description p {
+            margin-bottom: 0.5rem;
+            flex-grow: 1;
+        }
+        .player-meta {
+            font-size: 0.8rem;
+            opacity: 0.8;
+        }
+        #top-batters {
+            position: relative;
+        }
+        .table-container {
+            overflow-x: auto;
+            margin-top: 2rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            padding: 1.2rem;
+            text-align: left;
+            border-bottom: 1px solid var(--glass-border);
+        }
+        th {
+            background: rgba(255, 215, 0, 0.1);
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        tr:hover {
+            background: rgba(255, 215, 0, 0.05);
+        }
+        .player-info {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .player-info img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .goat-highlight {
+            background: rgba(255, 215, 0, 0.2);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+            border-left: 4px solid var(--primary);
+        }
+        .goat-highlight h4 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.2rem;
+        }
+        .goat-highlight p {
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+        #top-bowlers {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        #top-allrounders {
+            position: relative;
+        }
+        #top-wicketkeepers {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .wicketkeeper-container {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+            margin-top: 2rem;
+        }
+        .wicketkeeper-img {
+            flex: 1;
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            transform-style: preserve-3d;
+            transform: perspective(1000px) rotateY(10deg);
+            transition: var(--transition);
+        }
+        .wicketkeeper-img:hover {
+            transform: perspective(1000px) rotateY(0);
+        }
+        .wicketkeeper-img img {
+            width: 100%;
+            height: auto;
+            max-height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+        .wicketkeeper-stats {
+            flex: 1;
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        .wicketkeeper-stats h3 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+            font-size: 1.3rem;
+        }
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            padding: 0.8rem;
+            background: rgba(255, 215, 0, 0.05);
+            border-radius: 8px;
+            border-left: 3px solid var(--primary);
+        }
+        .stat-label {
+            font-weight: 500;
+            color: var(--light);
+        }
+        .stat-value {
+            color: var(--primary);
+            font-weight: 600;
+        }
+        #home-ground {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        #highest-scores {
+            position: relative;
+        }
+        .section-header {
+            margin-bottom: 4rem;
+            position: relative;
+        }
+        .section-header h2 {
+            position: relative;
+            display: inline-block;
+        }
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+        .scores-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .score-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            will-change: transform, opacity;
+            transform: translateZ(0);
+        }
+        .score-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), transparent);
+            z-index: -1;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        .score-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        .score-card:hover::before {
+            opacity: 1;
+        }
+        .score-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            transition: var(--transition);
+        }
+        .score-card:hover .score-img {
+            transform: scale(1.05);
+        }
+        .score-card h3 {
+            margin-bottom: 1rem;
+            color: white;
+            font-size: 1.3rem;
+        }
+        .score-highlight {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .scores-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 0.5rem 1rem;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            text-align: left;
+            flex-grow: 1;
+        }
+        .scores-grid div:nth-child(odd) {
+            font-weight: 500;
+            color: var(--primary);
+        }
+        .scores-grid div:nth-child(even) {
+            color: var(--light-gray);
+        }
+        .scores-grid a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        .scores-grid a:hover {
+            text-decoration: underline;
+        }
+        #captains {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .captains-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+        .captain-card {
+            border-radius: 16px;
+            overflow: hidden;
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            transition: var(--transition);
+            position: relative;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            will-change: transform, opacity;
+            transform: translateZ(0);
+        }
+        .captain-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+            border-color: var(--primary);
+        }
+        .captain-img-container {
+            height: 450px;
+            overflow: hidden;
+            position: relative;
+        }
+        .captain-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .captain-card:hover .captain-img {
+            transform: scale(1.05);
+        }
+        .captain-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            z-index: 1;
+        }
+        .captain-content {
+            padding: 2.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .captain-content h3 {
+            margin-bottom: 0.8rem;
+            color: white;
+            font-size: 1.3rem;
+        }
+        .captain-content p {
+            color: var(--light-gray);
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            line-height: 1.7;
+            flex-grow: 1;
+        }
+        .captain-tenure {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        #anthem {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            margin-top: 2rem;
+        }
+        .video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        footer {
+            text-align: center;
+            padding: 3rem 0 0 0;
+            background: linear-gradient(135deg, var(--darker), var(--dark));
+            position: relative;
+            flex-shrink: 0;
+            width: 100%;
+            margin-bottom: 0;
+        }
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+        }
+        footer p {
+            color: var(--light-gray);
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+        }
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        .social-links a {
+            color: var(--light-gray);
+            font-size: 1.5rem;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+        .social-links a:hover {
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.1s ease;
+            z-index: 999;
+            transform: translateZ(0);
+        }
+        .back-to-top.visible {
+            opacity: 1;
+            pointer-events: all;
+        }
+        .back-to-top:hover {
+            background: var(--primary);
+            color: var(--dark);
+            transform: translateY(-5px) translateZ(0);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.6; }
+            50% { opacity: 1; }
+        }
+        .stagger-item {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+        .stagger-item.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        @media screen and (max-width: 600px) {
+            .timeline::after { left: 31px; }
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+            .timeline-item::after { left: 15px; }
+            .right { left: 0%; }
+            .wicketkeeper-container { flex-direction: column; gap: 2rem; }
+            .wicketkeeper-container[style*="row-reverse"] { flex-direction: column; }
+            .wicketkeeper-img img { max-height: 300px; }
+            .players-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+            .player-description { font-size: 0.85rem; min-height: 100px; }
+            .scores-grid { grid-template-columns: 1fr; gap: 0.25rem; }
+            .gallery-container { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 992px) {
+            section { padding: 6rem 0; }
+            .hero-container, .history-container, .wicketkeeper-container { flex-direction: column; gap: 3rem; }
+            .hero-content { display: flex; flex-direction: column; align-items: center; }
+            .hero-content p { max-width: 100%; }
+            .hero-btns { justify-content: center; }
+            .hero-image img { max-width: 400px; }
+            .history-text { text-align: center; }
+            .achievements { justify-content: center; }
+            .leadership-container, .captains-container { grid-template-columns: 1fr; }
+            #jersey .history-container { flex-direction: column; align-items: center; }
+            .jersey-img { width: 100%; max-width: 340px; }
+        }
+        @media (max-width: 768px) {
+            .container { padding: 0 1.5rem; }
+            .menu-toggle { display: block; }
+            nav {
+                position: fixed;
+                top: 0;
+                left: -100%;
+                width: 80%;
+                max-width: 300px;
+                height: 100vh;
+                background: rgba(13, 13, 13, 0.98);
+                backdrop-filter: blur(10px);
+                padding: 6rem 2rem 2rem;
+                transition: var(--transition);
+                z-index: 1000;
+            }
+            nav.active { left: 0; }
+            nav ul { flex-direction: column; gap: 0; }
+            nav ul li { width: 100%; }
+            .dropdown-menu {
+                position: static;
+                background: rgba(13, 13, 13, 0.9);
+                box-shadow: none;
+                border-radius: 0;
+                margin: 0;
+                padding-left: 1rem;
+                max-height: 0;
+                overflow: hidden;
+                transition: max-height 0.3s ease;
+            }
+            .dropdown.active .dropdown-menu { max-height: 300px; padding-left: 1rem; }
+            .hero-btns { flex-direction: column; gap: 1rem; }
+            .btn { width: 100%; text-align: center; }
+            .scores-container { grid-template-columns: 1fr; }
+            .captains-container { gap: 2rem; }
+            .gallery-container { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+        }
+        @media (max-width: 480px) {
+            section { padding: 5rem 0; }
+            .section-header h2::after { width: 50px; height: 3px; bottom: -10px; }
+            .hero-image img { max-width: 320px; }
+        }
+        #season-review {
+            background: rgba(26, 26, 26, 0.7);
+            position: relative;
+        }
+        .season-summary-banner {
+            background: linear-gradient(135deg, rgba(255,215,0,0.12), rgba(0,75,160,0.12));
+            border: 1px solid rgba(255,215,0,0.25);
+            border-radius: 16px;
+            padding: 2rem 2.5rem;
+            margin-bottom: 3rem;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .season-badge {
+            background: var(--primary);
+            color: var(--dark);
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            white-space: nowrap;
+        }
+        .season-summary-banner p {
+            color: var(--light-gray);
+            line-height: 1.7;
+            margin: 0;
+        }
+        .season-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 3rem;
+        }
+        .season-stat-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .season-stat-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(255,215,0,0.15);
+        }
+        .season-stat-number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: block;
+            line-height: 1;
+            margin-bottom: 0.4rem;
+        }
+        .season-stat-label {
+            font-size: 0.85rem;
+            color: var(--light-gray);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .season-performers-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+        .season-highlights-card {
+            grid-column: 1 / -1;
+        }
+        @media (max-width: 900px) {
+            .season-performers-grid {
+                grid-template-columns: 1fr;
+            }
+            .season-highlights-card {
+                grid-column: 1;
+            }
+        }
+        .performer-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: var(--transition);
+        }
+        .performer-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 12px 30px rgba(255,215,0,0.15);
+        }
+        .performer-card h4 {
+            color: var(--primary);
+            margin-bottom: 1.2rem;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .performer-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.6rem 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+            gap: 0.8rem;
+        }
+        .performer-player-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            min-width: 0;
+        }
+        .performer-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(255,215,0,0.35);
+            flex-shrink: 0;
+            background: rgba(255,215,0,0.1);
+        }
+        .performer-item:last-child { border-bottom: none; }
+        .performer-name { font-weight: 600; color: var(--light); font-size: 0.95rem; }
+        .performer-stat { color: var(--primary); font-weight: 700; font-size: 0.95rem; white-space: nowrap; }
+        #hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+        }
+        .section-header h2 {
+            text-shadow: 0 0 40px rgba(255,215,0,0.08);
+        }
+        .sanju-slide-img {
+            position: relative;
+        }
+        .sanju-slide-img:hover {
+            transform: perspective(1000px) rotateY(0) !important;
+            box-shadow: none !important;
+        }
+        .sanju-slide-overlay {
+            display: none;
+        }
+        #sanjuModal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0; top: 0;
+            width: 100%; height: 100%;
+            background: rgba(0,0,0,0.92);
+            animation: fadeIn 0.3s;
+        }
+        #sanjuModal .sanju-modal-inner {
+            position: fixed;
+            top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            max-width: 900px;
+            width: 90%;
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+            animation: zoom 0.3s ease-in-out forwards;
+        }
+        #sanjuModal img {
+            width: 55%;
+            border-radius: 16px;
+            border: 3px solid rgba(255,215,0,0.4);
+            box-shadow: 0 20px 60px rgba(255,215,0,0.2);
+            object-fit: cover;
+        }
+        #sanjuModal .sanju-modal-info {
+            flex: 1;
+            background: rgba(26,26,26,0.95);
+            border: 1px solid rgba(255,215,0,0.2);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+        #sanjuModal .sanju-modal-info h3 {
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+        }
+        #sanjuModal .sanju-modal-info .subtitle {
+            font-size: 0.85rem;
+            color: var(--light-gray);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 1.5rem;
+        }
+        #sanjuModal .close-sanju {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: #f1f1f1;
+            font-size: 36px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        #sanjuModal .close-sanju:hover { color: var(--primary); }
+        .anthem-nav-btn {
+            background: rgba(255, 215, 0, 0.15);
+            border: 1px solid rgba(255, 215, 0, 0.4);
+            border-radius: 50px;
+            padding: 0.3rem 0.9rem !important;
+            color: var(--primary) !important;
+            transition: var(--transition);
+            display: flex !important;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .anthem-nav-btn:hover {
+            background: rgba(255, 215, 0, 0.3) !important;
+            color: white !important;
+        }
+        .anthem-nav-btn::after {
+            display: none !important;
+        }
+        .season-highlights-card .performer-item-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0 2rem;
+        }
+        @media (max-width: 900px) {
+            .season-highlights-card .performer-item-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .section-season-tag {
+            display: inline-block;
+            background: rgba(255,215,0,0.15);
+            color: var(--primary);
+            border: 1px solid rgba(255,215,0,0.3);
+            padding: 0.2rem 0.7rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-left: 0.8rem;
+            vertical-align: middle;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="back-to-top visible" id="backToTop"><i class="fas fa-arrow-up"></i></div>
+    <header id="header">
+        <div class="container header-container">
+            <a href="#" class="logo"><div class="logo-icon"><img src="https://iconape.com/wp-content/files/bj/331933/png/chennai-super-kings-logo.png" alt="CSK Logo"></div>Chennai <span>Super Kings</span></a>
+            <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
+            <nav id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="active">Welcome</a></li>
+                    <li class="dropdown">
+                        <a href="#history">Our Story <i class="fas fa-chevron-down" style="font-size: 0.8rem; margin-left: 0.5rem;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#history">Our Legacy</a></li>
+                            <li><a href="#leadership">Leadership</a></li>
+                            <li><a href="#jersey">Team Jersey</a></li>
+                            <li><a href="#home-ground">Our Fortress</a></li>
+                            <li><a href="#captains">The Captains</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#top-batters">Players <i class="fas fa-chevron-down" style="font-size: 0.8rem; margin-left: 0.5rem;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#top-batters">Batting Legends</a></li>
+                            <li><a href="#top-bowlers">Bowling Maestros</a></li>
+                            <li><a href="#top-allrounders">All-Round Heroes</a></li>
+                            <li><a href="#top-wicketkeepers">Wicketkeeping Wizard</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#highest-scores">Highest Scores</a></li>
+                    <li><a href="#squad">2026 Squad</a></li>
+                    <li><a href="#season-review">2026 Season</a></li>
+                    <li><a href="#dhoni">Thala MS Dhoni</a></li>
+                    <li><a href="#image-gallery">Gallery</a></li>
+                    <li><a href="#anthem" class="anthem-nav-btn"><i class="fas fa-music"></i> Anthem</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main-content">
+        <section id="hero">
+            <div class="container">
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <h1 class="center-text">Whistle Podu! 💛</h1>
+                        <p class="center-text">Welcome to the Chennai Super Kings Fan Hub — updated for IPL 2026. The season may not have gone as planned, but the Yellow Army's spirit never wavers. Once a Super King, always a Super King.</p>
+                        <div class="hero-btns">
+                            <a href="#season-review" class="btn btn-outline"><i class="fas fa-chart-line"></i> IPL 2026 Review</a>
+                            <a href="#squad" class="btn btn-outline"><i class="fas fa-users"></i> 2026 Squad</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="./CSK Team Celebration.jpg" alt="CSK Team Celebration">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="history">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Our Legacy</h2></div>
+                <div class="history-container">
+                    <div class="history-img"><img src="./CSK Trophy Celebration.jpg" alt="CSK Trophy Celebration" loading="lazy"></div>
+                    <div class="history-text">
+                        <h3 class="center-text">The Yellow Dynasty</h3>
+                        <p class="center-text">Founded in 2008, Chennai Super Kings quickly established itself as one of the most successful franchises in the Indian Premier League. Under the leadership of the legendary MS Dhoni, CSK has created a legacy of consistency, resilience, and success.</p>
+                        <p class="center-text">The team's iconic yellow jersey and the "Whistle Podu" anthem have become symbols of passion and loyalty for millions of fans worldwide, known collectively as the "Yellow Army".</p>
+                        <div class="achievements">
+                            <span class="achievement"><i class="fas fa-trophy"></i> 5 IPL Titles</span>
+                            <span class="achievement"><i class="fas fa-medal"></i> 2 Champions League T20</span>
+                            <span class="achievement"><i class="fas fa-flag"></i> Most IPL Finals</span>
+                            <span class="achievement"><i class="fas fa-chart-line"></i> Highest Win Percentage</span>
+                            <span class="achievement"><i class="fas fa-users"></i> Loyal Fan Base</span>
+                            <span class="achievement"><i class="fas fa-home"></i> M.A. Chidambaram Stadium</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="leadership">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Franchise Leadership</h2></div>
+                <div class="leadership-container">
+                    <div class="leadership-card stagger-item">
+                        <div class="leadership-img-container">
+                            <span class="leadership-badge">Owner</span>
+                            <img src="./N. Srinivasan.png" alt="N. Srinivasan" class="leadership-img" loading="lazy">
+                        </div>
+                        <div class="leadership-content">
+                            <h3 class="center-text">N. Srinivasan</h3>
+                            <div class="leadership-tenure">
+                                <span class="tenure-tag">Since 2008</span>
+                            </div>
+                            <p class="center-text">The principal owner of CSK through India Cements, N. Srinivasan has been a pivotal figure in Indian cricket administration, serving as former BCCI president and steering the franchise to unprecedented success.</p>
+                        </div>
+                    </div>
+                    <div class="leadership-card stagger-item">
+                        <div class="leadership-img-container">
+                            <span class="leadership-badge">CEO</span>
+                            <img src="./Kasi Viswanathan.png" alt="Kasi Viswanathan" class="leadership-img" loading="lazy">
+                        </div>
+                        <div class="leadership-content">
+                            <h3 class="center-text">K.S. Viswanathan</h3>
+                            <div class="leadership-tenure">
+                                <span class="tenure-tag">Since 2008</span>
+                            </div>
+                            <p class="center-text">Lovingly called 'Kasi Sir', he serves as the CEO of CSK with over five decades of experience in cricket administration, ensuring seamless operations and the enduring spirit of the Yellow Brigade.</p>
+                        </div>
+                    </div>
+                    <div class="leadership-card stagger-item">
+                        <div class="leadership-img-container">
+                            <span class="leadership-badge">Head Coach</span>
+                            <img src="./Stephen Fleming.png" alt="Stephen Fleming" class="leadership-img" loading="lazy">
+                        </div>
+                        <div class="leadership-content">
+                            <h3 class="center-text">Stephen Fleming</h3>
+                            <div class="leadership-tenure">
+                                <span class="tenure-tag">Since 2009</span>
+                            </div>
+                            <p class="center-text">The astute former New Zealand captain turned CSK head coach, whose tactical brilliance has masterminded five IPL titles and solidified the team's reputation for consistency.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="jersey">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="center-text">Team Jersey</h2>
+                </div>
+                <div class="history-container">
+                    
+                    <div class="jersey-img">
+                        <img src="./Front Jersey.png" alt="CSK 2026 Jersey - Front View" loading="lazy">
+                    </div>
+                    
+                    <div class="jersey-partners center-text">
+                        <h3>IPL 2026 Jersey Sponsors</h3>
+                        <div class="partner-item">
+                            <strong>Principal Jersey Sponsor:</strong>
+                            Etihad Airways
+                        </div>
+                        <div class="partner-item">
+                            <strong>Official Sponsor (Front Right Chest):</strong>
+                            Ashok Leyland
+                        </div>
+                        <div class="partner-item">
+                            <strong>Official Merchandise and Kit Partner:</strong>
+                            playR (2025–2026)
+                        </div>
+                        <div class="partner-item">
+                            <strong>Official Logistics Partner (Back of Shirt):</strong>
+                            FedEx
+                        </div>
+                        <p class="partner-description">
+                            Ashok Leyland's logo now proudly features on the front right chest of CSK's iconic yellow jersey, marking a strong new partnership with the five-time champions. playR continues as the official kit and merchandise partner, delivering high-quality fan apparel and team kits.
+                        </p>
+                    </div>
+                    
+                    <div class="jersey-img">
+                        <img src="./Back Jersey.png" alt="CSK 2026 Jersey - Back View" loading="lazy">
+                    </div>
+                </div>
+                
+                <div class="jersey-highlight center-text">
+                    <h4>The First IPL Team to Soar with Etihad Livery</h4>
+                    <p>
+                        CSK etched its name in history as the first IPL franchise to grace an Etihad Airways aircraft with the iconic Yellow Army theme. The specially liveried Airbus A320neo celebrated the team's spirit ahead of IPL 2025 and continues to inspire in 2026.
+                    </p>
+                    <div class="video-container">
+                        <video class="video-player" controls preload="metadata">
+                            <source src="./Ethihad Airways.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                    <div class="reel-caption center-text">
+                        Yellove takes flight!<br>
+                        Etihad Airways proudly unveils its CSK-themed livery, celebrating the unbreakable spirit of the Yellow Army in the skies.
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="home-ground">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Home Ground: M.A. Chidambaram Stadium</h2></div>
+                <div class="history-container">
+                    <div class="history-img"><img src="https://i.pinimg.com/1200x/62/97/8f/62978f53c62eb778d8543cb7af0e177d.jpg" alt="M.A. Chidambaram Stadium" loading="lazy"></div>
+                    <div class="history-text">
+                        <h3 class="center-text">Chepauk - The Heart of CSK</h3>
+                        <p class="center-text">The M.A. Chidambaram Stadium, fondly known as Chepauk, is the iconic home ground of Chennai Super Kings since the inception of the IPL in 2008. Located in Chepauk, Chennai, this historic venue has been a fortress for the Yellow Army, hosting thrilling matches and legendary performances.</p>
+                        <p class="center-text">Named after former BCCI president M.A. Chidambaram, the stadium boasts a capacity of 38,000 spectators and is renowned for its spin-friendly pitch, which has often turned the tide in favor of CSK's spinners.</p>
+                        <div class="achievements">
+                            <span class="achievement"><i class="fas fa-users"></i> Capacity: 38,000</span>
+                            <span class="achievement"><i class="fas fa-home"></i> Established: 1916</span>
+                            <span class="achievement"><i class="fas fa-trophy"></i> Hosted 5 IPL Finals</span>
+                            <span class="achievement"><i class="fas fa-map-marker-alt"></i> Location: Chepauk, Chennai</span>
+                            <span class="achievement"><i class="fas fa-lightbulb"></i> Spin-Friendly Pitch</span>
+                            <span class="achievement"><i class="fas fa-futbol"></i> Floodlit Since 1986</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="captains">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">CSK Captains</h2></div>
+                <div class="captains-container">
+                    <div class="captain-card stagger-item">
+                        <div class="captain-img-container">
+                            <span class="captain-badge">Thala</span>
+                            <img src="./MS Dhoni.jpg" alt="MS Dhoni" class="captain-img" loading="lazy">
+                        </div>
+                        <div class="captain-content">
+                            <h3 class="center-text">M. S. Dhoni</h3>
+                            <div class="captain-tenure">
+                                <span class="tenure-tag">2008–2023</span>
+                                <span class="tenure-tag">5 IPL Titles</span>
+                            </div>
+                            <p class="center-text">The face of CSK and the IPL itself, Dhoni's calm leadership, sharp strategies, and finishing skills made CSK the most consistent IPL team. He led the team to 5 IPL trophies and is adored as "Thala" by fans.</p>
+                        </div>
+                    </div>
+                    <div class="captain-card stagger-item">
+                        <div class="captain-img-container">
+                            <span class="captain-badge">Chinna Thala</span>
+                            <img src="./Chinna Thala.jpg" alt="Chinna Thala" class="captain-img" loading="lazy">
+                        </div>
+                        <div class="captain-content">
+                            <h3 class="center-text">Suresh Raina</h3>
+                            <div class="captain-tenure">
+                                <span class="tenure-tag">2010–2011</span>
+                                <span class="tenure-tag">Stand-in Captain</span>
+                            </div>
+                            <p class="center-text">Fondly called "Chinna Thala," Raina captained CSK briefly in Dhoni's absence. Known as "Mr. IPL," he was the backbone of CSK's batting for years.</p>
+                        </div>
+                    </div>
+                    <div class="captain-card stagger-item">
+                        <div class="captain-img-container">
+                            <span class="captain-badge">Thalapathi</span>
+                            <img src="./Ravindra Jadeja.jpg" alt="Ravindra Jadeja" class="captain-img" loading="lazy">
+                        </div>
+                        <div class="captain-content">
+                            <h3 class="center-text">Ravindra Jadeja</h3>
+                            <div class="captain-tenure">
+                                <span class="tenure-tag">2022</span>
+                                <span class="tenure-tag">Mid-season</span>
+                            </div>
+                            <p class="center-text">Took over as captain in 2022, but stepped down mid-season due to form pressure. Still, Jadeja remains one of CSK's most valuable all-rounders and a match-winner in big games.</p>
+                        </div>
+                    </div>
+                    <div class="captain-card stagger-item">
+                        <div class="captain-img-container">
+                            <span class="captain-badge">Rocket Raja</span>
+                            <img src="./Ruturaj Gaikwad.jpg" alt="Ruturaj Gaikwad" class="captain-img" loading="lazy">
+                        </div>
+                        <div class="captain-content">
+                            <h3 class="center-text">Ruturaj Gaikwad</h3>
+                            <div class="captain-tenure">
+                                <span class="tenure-tag">2024–present</span>
+                                <span class="tenure-tag">Youngest Captain</span>
+                            </div>
+                            <p class="center-text">The youngest captain in CSK's history, Gaikwad represents the next generation. His calm demeanor and batting consistency make him a natural successor to Dhoni's legacy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="top-batters">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Top Batters for CSK (2008–2026) <span class="section-season-tag">All-Time</span></h2></div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Player</th>
+                                <th>Runs for CSK</th>
+                                <th>Innings / Matches</th>
+                                <th>50s</th>
+                                <th>100s</th>
+                                <th>4s</th>
+                                <th>6s</th>
+                                <th>Avg</th>
+                                <th>SR</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/1200x/47/55/00/4755006c5f6ca4f95f42caed9d353001.jpg" alt="MS Dhoni" loading="lazy">
+                                        <div><strong>MS Dhoni</strong></div>
+                                    </div>
+                                </td>
+                                <td>4,865</td><td>215 / 248</td><td>22</td><td>0</td><td>342</td><td>234</td><td>39.23</td><td>139.11</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/736x/0d/9c/67/0d9c67d7f4c63f66654b513d3a5a4897.jpg" alt="Suresh Raina" loading="lazy">
+                                        <div><strong>Suresh Raina</strong></div>
+                                    </div>
+                                </td>
+                                <td>4,687</td><td>171 / 176</td><td>37</td><td>1</td><td>425</td><td>180</td><td>32.52</td><td>136.88</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/1200x/f1/b9/e5/f1b9e58269c26ec7ac72987d9cba8065.jpg" alt="Ruturaj Gaikwad" loading="lazy">
+                                        <div><strong>Ruturaj Gaikwad</strong></div>
+                                    </div>
+                                </td>
+                                <td>2,842</td><td>87 / 88</td><td>24</td><td>2</td><td>268</td><td>111</td><td>39.48</td><td>136.90</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/1200x/42/8c/0a/428c0aa614eb42a2b6ae7656eba1dcee.jpg" alt="Faf du Plessis" loading="lazy">
+                                        <div><strong>Faf du Plessis</strong></div>
+                                    </div>
+                                </td>
+                                <td>2,721</td><td>86 / 91</td><td>20</td><td>0</td><td>247</td><td>87</td><td>35.33</td><td>131.44</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/736x/ce/92/39/ce9239472b1f8ac9e200eb429f351106.jpg" alt="Ravindra Jadeja" loading="lazy">
+                                        <div><strong>Ravindra Jadeja</strong></div>
+                                    </div>
+                                </td>
+                                <td>2,198</td><td>139 / 186</td><td>5</td><td>0</td><td>161</td><td>83</td><td>28.54</td><td>136.09</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="goat-highlight center-text">
+                    <h4>All-Time GOAT Batter: MS Dhoni</h4>
+                    <p>MS Dhoni is CSK's top run-scorer, known for his composure, leadership, and match-winning finishing abilities. His enduring impact and consistency make him the ultimate GOAT Batter for the Yellow Army.</p>
+                </div>
+            </div>
+        </section>
+        <section id="top-bowlers">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Top Bowlers for CSK (2008–2026) <span class="section-season-tag">All-Time</span></h2></div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Player</th>
+                                <th>Wkts for CSK</th>
+                                <th>Innings / Matches</th>
+                                <th>5w</th>
+                                <th>BBI</th>
+                                <th>Avg</th>
+                                <th>Econ</th>
+                                <th>SR</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/736x/ce/92/39/ce9239472b1f8ac9e200eb429f351106.jpg" alt="Ravindra Jadeja" loading="lazy">
+                                        <div><strong>Ravindra Jadeja</strong></div>
+                                    </div>
+                                </td>
+                                <td>143</td><td>173 / 186</td><td>1</td><td>5/16</td><td>28.32</td><td>7.63</td><td>22.2</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://img1.hscicdn.com/image/upload/f_auto,t_ds_wide_w_1280,q_70/lsci/db/PICTURES/CMS/309100/309174.6.jpg" alt="Dwayne Bravo" loading="lazy">
+                                        <div><strong>Dwayne Bravo</strong></div>
+                                    </div>
+                                </td>
+                                <td>140</td><td>113 / 116</td><td>0</td><td>4/42</td><td>22.47</td><td>8.36</td><td>16.1</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://www.aljazeera.com/wp-content/uploads/2025/08/2025-05-07T140034Z_1589109945_UP1EL5712WWSW_RTRMADP_3_CRICKET-IPL-KKR-CSK-1756288593.jpg?resize=770%2C513&quality=80" alt="Ravichandran Ashwin" loading="lazy">
+                                        <div><strong>Ravichandran Ashwin</strong></div>
+                                    </div>
+                                </td>
+                                <td>97</td><td>103 / 106</td><td>0</td><td>3/16</td><td>25.39</td><td>6.68</td><td>22.8</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/736x/3e/13/de/3e13de31ad0377c596c0c8c01d2ad186.jpg" alt="Deepak Chahar" loading="lazy">
+                                        <div><strong>Deepak Chahar</strong></div>
+                                    </div>
+                                </td>
+                                <td>76</td><td>76 / 76</td><td>0</td><td>4/13</td><td>27.71</td><td>7.91</td><td>21.0</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://www.behindwoods.com/news-shots-slideshow/chennai-super-kings-all-time-xi/images/albie-morkel.jpg" alt="Albie Morkel" loading="lazy">
+                                        <div><strong>Albie Morkel</strong></div>
+                                    </div>
+                                </td>
+                                <td>76</td><td>75 / 78</td><td>0</td><td>4/32</td><td>27.02</td><td>8.08</td><td>20.0</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="goat-highlight center-text">
+                    <h4>All-Time Champion Bowler: Ravindra Jadeja</h4>
+                    <p>Ravindra Jadeja is one of CSK's most impactful players, with 170 wickets and invaluable contributions with both bat and ball. His consistency, versatility, and match-winning performances make him a Champion Bowler.</p>
+                </div>
+            </div>
+        </section>
+        <section id="top-allrounders">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Top All-Rounders for CSK (2008–2026) <span class="section-season-tag">All-Time</span></h2></div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Player</th>
+                                <th>Matches</th>
+                                <th>Runs</th>
+                                <th>Bat Avg</th>
+                                <th>Wkts</th>
+                                <th>Best Bowling</th>
+                                <th>Bowl Avg</th>
+                                <th>Econ</th>
+                                <th>SR</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://i.pinimg.com/736x/ce/92/39/ce9239472b1f8ac9e200eb429f351106.jpg" alt="Ravindra Jadeja" loading="lazy">
+                                        <div><strong>Ravindra Jadeja</strong></div>
+                                    </div>
+                                </td>
+                                <td>186</td><td>2,198</td><td>34.2</td><td>143</td><td>5/16</td><td>28.32</td><td>7.63</td><td>22.2</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://mxp-media.ilnmedia.com/media/content/2020/Sep/CSK-Fans-Call-Shane-Watson-A-True-Fighter1400_5f7078de24d2b.jpeg?w=1100&h=513&cc=1" alt="Shane Watson" loading="lazy">
+                                        <div><strong>Shane Watson</strong></div>
+                                    </div>
+                                </td>
+                                <td>43</td><td>1252</td><td>33.7</td><td>6</td><td>2/29</td><td>41.83</td><td>8.96</td><td>28.0</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://img1.hscicdn.com/image/upload/f_auto,t_ds_wide_w_1280,q_70/lsci/db/PICTURES/CMS/309100/309174.6.jpg" alt="Dwayne Bravo" loading="lazy">
+                                        <div><strong>Dwayne Bravo</strong></div>
+                                    </div>
+                                </td>
+                                <td>116</td><td>1,004</td><td>28.1</td><td>140</td><td>4/22</td><td>22.47</td><td>8.36</td><td>16.1</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://www.behindwoods.com/news-shots-slideshow/chennai-super-kings-all-time-xi/images/albie-morkel.jpg" alt="Albie Morkel" loading="lazy">
+                                        <div><strong>Albie Morkel</strong></div>
+                                    </div>
+                                </td>
+                                <td>78</td><td>827</td><td>21.1</td><td>76</td><td>4/32</td><td>27.02</td><td>8.08</td><td>20.0</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="player-info">
+                                        <img src="https://media.crictracker.com/media/attachments/1716550846107_Mitchell-Santner.jpeg" alt="Mitchell Santner" loading="lazy">
+                                        <div><strong>Mitchell Santner</strong></div>
+                                    </div>
+                                </td>
+                                <td>52</td><td>360</td><td>18.0</td><td>48</td><td>3/12</td><td>29.5</td><td>7.8</td><td>22.1</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="goat-highlight center-text">
+                    <h4>All-Time Premier All-Rounder: Ravindra Jadeja</h4>
+                    <p>Ravindra Jadeja stands out as CSK's premier all-rounder with exceptional contributions in batting, bowling, and fielding. His versatility and impact in crucial games make him the premier all-rounder.</p>
+                </div>
+            </div>
+        </section>
+        <section id="top-wicketkeepers">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Wicket Keepers for CSK <span class="section-season-tag">Updated 2026</span></h2></div>
+
+                <div class="wicketkeeper-container">
+                    <div class="wicketkeeper-img">
+                        <img src="./WicketKeeping.jpg" alt="MS Dhoni Wicketkeeping" loading="lazy">
+                    </div>
+                    <div class="wicketkeeper-stats">
+                        <h3 class="center-text">MS Dhoni</h3>
+                        <p style="text-align:center; color: var(--primary); font-size: 0.9rem; margin-bottom: 1.2rem; letter-spacing: 0.05em; text-transform: uppercase;">Wicket Keeper · 2008–2026 · All-Time Legend</p>
+                        <div class="stat-item">
+                            <span class="stat-label">Catches</span>
+                            <span class="stat-value">132</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Stumpings</span>
+                            <span class="stat-value">39</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Total Dismissals</span>
+                            <span class="stat-value">171</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Innings / Matches</span>
+                            <span class="stat-value">215 / 248</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Dismissals per Inn</span>
+                            <span class="stat-value">0.79</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="wicketkeeper-container" style="margin-top: 4rem; flex-direction: row-reverse;">
+                    <div class="wicketkeeper-img sanju-slide-img" id="sanjuImgWrap">
+                        <img src="https://i.pinimg.com/736x/9a/99/8a/9a998a4f321222a35473c863a606bcb3.jpg" alt="Sanju Samson Wicketkeeping" loading="lazy">
+                    </div>
+                    <div class="wicketkeeper-stats">
+                        <h3 class="center-text">Sanju Samson</h3>
+                        <p style="text-align:center; color: var(--primary); font-size: 0.9rem; margin-bottom: 1.2rem; letter-spacing: 0.05em; text-transform: uppercase;">Wicket Keeper · IPL 2026 · Star Signing</p>
+                        <div class="stat-item">
+                            <span class="stat-label">Catches</span>
+                            <span class="stat-value">4</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Stumpings</span>
+                            <span class="stat-value">2</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Total Dismissals</span>
+                            <span class="stat-value">6</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Innings / Matches</span>
+                            <span class="stat-value">14 / 14</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Dismissals per Inn</span>
+                            <span class="stat-value">0.5</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="goat-highlight center-text">
+                    <h4>All-Time GOAT Wicketkeeper: MS Dhoni</h4>
+                    <p>MS Dhoni stands unmatched as CSK's wicketkeeping legend. With over 171 dismissals, lightning stumpings, and unmatched composure behind the stumps, he is the undisputed GOAT. In 2026, Sanju Samson joins as CSK's new WK powerhouse — a spectacular signing who lit up the season with two centuries and the best individual knock at Wankhede.</p>
+                </div>
+            </div>
+        </section>
+        <section id="highest-scores">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">CSK's Memorable High Scores</h2></div>
+                <div class="scores-container">
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">226/6</div>
+                        <img src="./CSK vs RCB.avif" alt="CSK vs RCB" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs RCB</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>April 17, 2023</div>
+                            <div>Stadium:</div><div>M. Chinnaswamy Stadium, Bengaluru</div>
+                            <div>Top Runs:</div><div>Devon Conway (83)</div>
+                            <div>Top Wickets:</div><div>Tushar Deshpande (3 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2023-1345038/royal-challengers-bangalore-vs-chennai-super-kings-24th-match-1359498/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">218/4</div>
+                        <img src="./CSK vs MI.jpg" alt="CSK vs MI" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs MI</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>May 01, 2021</div>
+                            <div>Stadium:</div><div>Arun Jaitley Stadium, Delhi</div>
+                            <div>Top Runs:</div><div>Ambati Rayudu (72)</div>
+                            <div>Top Wickets:</div><div>Sam Curran (3 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/ipl-2021-1249214/mumbai-indians-vs-chennai-super-kings-27th-match-1254084/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">235/4</div>
+                        <img src="./CSK vs KKR.webp" alt="CSK vs KKR" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs KKR</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>April 23, 2023</div>
+                            <div>Stadium:</div><div>Eden Gardens, Kolkata</div>
+                            <div>Top Runs:</div><div>Ajinkya Rahane (71*)</div>
+                            <div>Top Wickets:</div><div>Maheesh Theekshana (2 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2023-1345038/kolkata-knight-riders-vs-chennai-super-kings-33rd-match-1359507/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">223/3</div>
+                        <img src="./CSK vs SRH.avif" alt="CSK vs SRH" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs SRH</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>May 08, 2013</div>
+                            <div>Stadium:</div><div>Rajiv Gandhi International Stadium, Hyderabad</div>
+                            <div>Top Runs:</div><div>Suresh Raina (99*)</div>
+                            <div>Top Wickets:</div><div>Mohit Sharma (2 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2013-586733/sunrisers-hyderabad-vs-chennai-super-kings-54th-match-598051/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">246/5</div>
+                        <img src="CSK vs RR.avif" alt="CSK vs RR" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs RR</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>April 03, 2010</div>
+                            <div>Stadium:</div><div>MA Chidambaram Stadium, Chennai</div>
+                            <div>Top Runs:</div><div>Murali Vijay (127)</div>
+                            <div>Top Wickets:</div><div>Doug Bollinger (2 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2009-10-418064/chennai-super-kings-vs-rajasthan-royals-32nd-match-419137/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">217/7</div>
+                        <img src="CSK vs LSG.avif" alt="CSK vs LSG" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs LSG</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>April 03, 2023</div>
+                            <div>Stadium:</div><div>MA Chidambaram Stadium, Chennai</div>
+                            <div>Top Runs:</div><div>Ruturaj Gaikwad (57)</div>
+                            <div>Top Wickets:</div><div>Moeen Ali (4 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2023-1345038/chennai-super-kings-vs-lucknow-super-giants-6th-match-1359480/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">223/3</div>
+                        <img src="CSK vs DC.webp" alt="CSK vs DC" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs DC</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>May 20, 2023</div>
+                            <div>Stadium:</div><div>Arun Jaitley Stadium, Delhi</div>
+                            <div>Top Runs:</div><div>Devon Conway (87)</div>
+                            <div>Top Wickets:</div><div>Deepak Chahar (3 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2023-1345038/delhi-capitals-vs-chennai-super-kings-67th-match-1359541/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">240/5</div>
+                        <img src="CSK vs PBKS.avif" alt="CSK vs PBKS" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs PBKS</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>April 19, 2008</div>
+                            <div>Stadium:</div><div>Punjab Cricket Association Stadium, Mohali</div>
+                            <div>Top Runs:</div><div>Michael Hussey (116*)</div>
+                            <div>Top Wickets:</div><div>Muttiah Muralitharan (1 wkt)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2007-08-313494/kings-xi-punjab-vs-chennai-super-kings-2nd-match-335983/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                    <div class="score-card stagger-item">
+                        <div class="score-highlight">206/6</div>
+                        <img src="CSK vs GT.webp" alt="CSK vs GT" class="score-img" loading="lazy">
+                        <h3 class="center-text">CSK vs GT</h3>
+                        <div class="scores-grid">
+                            <div>Date:</div><div>March 26, 2024</div>
+                            <div>Stadium:</div><div>MA Chidambaram Stadium, Chennai</div>
+                            <div>Top Runs:</div><div>Shivam Dube (51)</div>
+                            <div>Top Wickets:</div><div>Tushar Deshpande (2 wkts)</div>
+                            <div>Scorecard:</div><div><a href="https://www.espncricinfo.com/series/indian-premier-league-2024-1410320/chennai-super-kings-vs-gujarat-titans-7th-match-1422125/full-scorecard">View Full Scorecard</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<section id="squad">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="center-text">IPL 2026 Squad</h2>
+        </div>
+
+        
+        <div class="role-section">
+            <h3>Batters</h3>
+            <div class="players-grid">
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/102.png" alt="Ruturaj Gaikwad" loading="lazy">
+                    <span>Ruturaj Gaikwad</span>
+                    <div class="player-description">
+                        <h5>Ruturaj Gaikwad</h5>
+                        <p>CSK captain and elegant right handed opener renowned for consistency, timing, and leadership at the top of the order.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/3497.png" alt="Ayush Mhatre" loading="lazy">
+                    <span>Ayush Mhatre</span>
+                    <div class="player-description">
+                        <h5>Ayush Mhatre</h5>
+                        <p>Young opening sensation who impressed with aggressive batting before suffering a hamstring injury during IPL 2026.</p>
+                        <div class="player-meta">Indian • Injured</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/797.png" alt="Dewald Brevis" loading="lazy">
+                    <span>Dewald Brevis</span>
+                    <div class="player-description">
+                        <h5>Dewald Brevis</h5>
+                        <p>Explosive South African batter nicknamed "Baby AB". Known for fearless strokeplay and match-changing power hitting.</p>
+                        <div class="player-meta">Overseas</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/139.png" alt="Sarfaraz Khan" loading="lazy">
+                    <span>Sarfaraz Khan</span>
+                    <div class="player-description">
+                        <h5>Sarfaraz Khan</h5>
+                        <p>Technically gifted middle-order batter who excels against spin and brings vast domestic cricket experience.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+        <div class="role-section">
+            <h3>Wicket-Keepers</h3>
+            <div class="players-grid">
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/57.png" alt="MS Dhoni" loading="lazy">
+                    <span>MS Dhoni</span>
+                    <div class="player-description">
+                        <h5>MS Dhoni</h5>
+                        <p>Legendary wicket-keeper and finisher whose leadership and game awareness continue to inspire CSK.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/190.png" alt="Sanju Samson" loading="lazy">
+                    <span>Sanju Samson</span>
+                    <div class="player-description">
+                        <h5>Sanju Samson</h5>
+                        <p>Dynamic wicket-keeper batter acquired ahead of IPL 2026. One of CSK's most impactful run-scorers of the season.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/1486.png" alt="Urvil Patel" loading="lazy">
+                    <span>Urvil Patel</span>
+                    <div class="player-description">
+                        <h5>Urvil Patel</h5>
+                        <p>Aggressive wicket-keeper batter capable of providing quick starts and maintaining pressure on bowlers.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/4540.png" alt="Kartik Sharma" loading="lazy">
+                    <span>Kartik Sharma</span>
+                    <div class="player-description">
+                        <h5>Kartik Sharma</h5>
+                        <p>Promising young keeper-batter known for athletic glovework and attacking intent.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+        <div class="role-section">
+            <h3>All-Rounders</h3>
+            <div class="players-grid">
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/1216.png" alt="Jamie Overton" loading="lazy">
+                    <span>Jamie Overton</span>
+                    <div class="player-description">
+                        <h5>Jamie Overton</h5>
+                        <p>Tall English pace-bowling all-rounder known for raw pace and aggressive lower-order batting.</p>
+                        <div class="player-meta">Overseas • Injured</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/211.png" alt="Shivam Dube" loading="lazy">
+                    <span>Shivam Dube</span>
+                    <div class="player-description">
+                        <h5>Shivam Dube</h5>
+                        <p>Powerful left-handed hitter who specializes in dominating spin attacks and finishing innings strongly.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/979.png" alt="Aman Hakim Khan" loading="lazy">
+                    <span>Aman Hakim Khan</span>
+                    <div class="player-description">
+                        <h5>Aman Hakim Khan</h5>
+                        <p>Hard-hitting all-rounder who strengthens the middle order while providing medium-pace bowling options.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/3559.png" alt="Ramakrishna Ghosh" loading="lazy">
+                    <span>Ramakrishna Ghosh</span>
+                    <div class="player-description">
+                        <h5>Ramakrishna Ghosh</h5>
+                        <p>Emerging all-round talent who contributes with both bat and ball. Missed part of IPL 2026 due to injury.</p>
+                        <div class="player-meta">Indian • Injured</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/4541.png" alt="Prashant Veer" loading="lazy">
+                    <span>Prashant Veer</span>
+                    <div class="player-description">
+                        <h5>Prashant Veer</h5>
+                        <p>Young Indian all-rounder recognized for fearless batting and useful seam bowling.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                 <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/2032.png" alt="Matthew Short" loading="lazy">
+                    <span>Matthew Short</span>
+                    <div class="player-description">
+                        <h5>Matthew Short</h5>
+                        <p>Australian batting all-rounder capable of explosive starts and useful off-spin contributions.</p>
+                        <div class="player-meta">Overseas</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/3493.png" alt="Zak Foulkes" loading="lazy">
+                    <span>Zak Foulkes</span>
+                    <div class="player-description">
+                        <h5>Zak Foulkes</h5>
+                        <p>New Zealand seam-bowling all-rounder valued for control, discipline, and versatility.</p>
+                        <div class="player-meta">Overseas</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="role-section">
+            <h3>Bowlers</h3>
+            <div class="players-grid">
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/975.png" alt="Noor Ahmad" loading="lazy">
+                    <span>Noor Ahmad</span>
+                    <div class="player-description">
+                        <h5>Noor Ahmad</h5>
+                        <p>Afghanistan's left-arm wrist spinner renowned for deception, flight, and wicket-taking ability.</p>
+                        <div class="player-meta">Overseas</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/3106.png" alt="Anshul Kamboj" loading="lazy">
+                    <span>Anshul Kamboj</span>
+                    <div class="player-description">
+                        <h5>Anshul Kamboj</h5>
+                        <p>CSK's breakout pace star and leading wicket-taker, renowned for seam movement and consistency.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/722.png" alt="Akeal Hosein" loading="lazy">
+                    <span>Akeal Hosein</span>
+                    <div class="player-description">
+                        <h5>Akeal Hosein</h5>
+                        <p>West Indies left-arm spinner known for tight lines, economical spells, and powerplay control.</p>
+                        <div class="player-meta">Overseas</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/970.png" alt="Mukesh Choudhary" loading="lazy">
+                    <span>Mukesh Choudhary</span>
+                    <div class="player-description">
+                        <h5>Mukesh Choudhary</h5>
+                        <p>Left-arm seamer capable of swinging the ball early and controlling the powerplay.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/2256.png" alt="Gurjapneet Singh" loading="lazy">
+                    <span>Gurjapneet Singh</span>
+                    <div class="player-description">
+                        <h5>Gurjapneet Singh</h5>
+                        <p>Promising young pacer with raw pace and the ability to generate bounce.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/8.png" alt="Khaleel Ahmed" loading="lazy">
+                    <span>Khaleel Ahmed</span>
+                    <div class="player-description">
+                        <h5>Khaleel Ahmed</h5>
+                        <p>Left-arm pacer who generates swing with the new ball and regularly strikes in the powerplay.</p>
+                        <div class="player-meta">Indian • Injured</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/192.png" alt="Shreyas Gopal" loading="lazy">
+                    <span>Shreyas Gopal</span>
+                    <div class="player-description">
+                        <h5>Shreyas Gopal</h5>
+                        <p>Experienced leg-spinner known for control, variations, and economical spells.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/71.png" alt="Matt Henry" loading="lazy">
+                    <span>Matt Henry</span>
+                    <div class="player-description">
+                        <h5>Matt Henry</h5>
+                        <p>New Zealand fast bowler recognized for seam movement, accuracy, and wicket-taking consistency.</p>
+                        <div class="player-meta">Overseas</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/171.png" alt="Rahul Chahar" loading="lazy">
+                    <span>Rahul Chahar</span>
+                    <div class="player-description">
+                        <h5>Rahul Chahar</h5>
+                        <p>Attacking leg-spinner capable of breaking partnerships during the middle overs.</p>
+                        <div class="player-meta">Indian</div>
+                    </div>
+                </div>
+                
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/Default-Men.png" alt="Nathan Ellis" loading="lazy">
+                    <span>Nathan Ellis</span>
+                    <div class="player-description">
+                        <h5>Nathan Ellis</h5>
+                        <p>Australian death-over specialist known for yorkers, slower balls, and tactical bowling.</p>
+                        <div class="player-meta">Overseas • Injured</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        
+        <div style="margin-top: 80px;"></div>
+
+        
+        <div class="role-section">
+            <h3>Replacement Signings</h3>
+            <div class="players-grid">
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/2518.png" alt="Spencer Johnson" loading="lazy">
+                    <span>Spencer Johnson</span>
+                    <div class="player-description">
+                        <h5>Spencer Johnson</h5>
+                        <p>Australian left-arm fast bowler signed after Nathan Ellis was ruled out before IPL 2026.</p>
+                        <div class="player-meta">Overseas • Replaced Nathan Ellis</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/1045.png" alt="Akash Madhwal" loading="lazy">
+                    <span>Akash Madhwal</span>
+                    <div class="player-description">
+                        <h5>Akash Madhwal</h5>
+                        <p>Indian pacer brought into the squad following Ayush Mhatre's injury.</p>
+                        <div class="player-meta">Indian • Replaced Ayush Mhatre</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/assets/images/Default-Men.png" alt="Dian Forrester" loading="lazy">
+                    <span>Dian Forrester</span>
+                    <div class="player-description">
+                        <h5>Dian Forrester</h5>
+                        <p>Explosive Caribbean all-rounder signed as Jamie Overton's replacement.</p>
+                        <div class="player-meta">Overseas • Replaced Jamie Overton</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/assets/images/Default-Men.png" alt="Kuldip Yadav" loading="lazy">
+                    <span>Kuldip Yadav</span>
+                    <div class="player-description">
+                        <h5>Kuldip Yadav</h5>
+                        <p>Left-arm pacer added after Khaleel Ahmed suffered a quadricep injury.</p>
+                        <div class="player-meta">Indian • Replaced Khaleel Ahmed</div>
+                    </div>
+                </div>
+
+                <div class="player-card stagger-item">
+                    <img src="https://documents.iplt20.com/ipl/assets/images/Default-Men.png" alt="Macneil Noronha" loading="lazy">
+                    <span>Macneil Noronha</span>
+                    <div class="player-description">
+                        <h5>Macneil Noronha</h5>
+                        <p>Young Indian all-rounder brought into the squad after Ramakrishna Ghosh's foot fracture.</p>
+                        <div class="player-meta">Indian • Replaced Ramakrishna Ghosh</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+        <section id="season-review">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">IPL 2026 Season Review</h2></div>
+                <div class="season-summary-banner">
+                    <span class="season-badge">IPL 2026</span>
+                    <p>CSK finished outside the playoffs for the third consecutive season, eliminated on May 21 after a defeat to Gujarat Titans. Despite a spirited second half of the season, injuries to Ayush Mhatre, Khaleel Ahmed, and the prolonged absence of MS Dhoni proved costly. The Yellow Army stays resilient — the rebuild continues. <strong style="color: var(--primary);">Whistle Podu, always. 💛</strong></p>
+                </div>
+
+                
+                <div class="season-stats-grid">
+                    <div class="season-stat-card stagger-item">
+                        <span class="season-stat-number">6</span>
+                        <span class="season-stat-label">Wins (14 matches)</span>
+                    </div>
+                    <div class="season-stat-card stagger-item">
+                        <span class="season-stat-number">8</span>
+                        <span class="season-stat-label">Losses</span>
+                    </div>
+                    <div class="season-stat-card stagger-item">
+                        <span class="season-stat-number">8th</span>
+                        <span class="season-stat-label">Final Standing</span>
+                    </div>
+                    <div class="season-stat-card stagger-item">
+                        <span class="season-stat-number">21</span>
+                        <span class="season-stat-label">Anshul Kamboj Wkts</span>
+                    </div>
+                    <div class="season-stat-card stagger-item">
+                        <span class="season-stat-number">2</span>
+                        <span class="season-stat-label">Sanju Samson Tons</span>
+                    </div>
+                    <div class="season-stat-card stagger-item">
+                        <span class="season-stat-number">103</span>
+                        <span class="season-stat-label">Biggest Win Margin (vs MI)</span>
+                    </div>
+                </div>
+
+                
+                <div class="season-performers-grid">
+                    <div class="performer-card stagger-item">
+                        <h4><i class="fas fa-bat"></i> Top Run Scorers (IPL 2026)</h4>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/190.png" alt="Sanju Samson" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Sanju Samson</span>
+                            </div>
+                            <span class="performer-stat">~477 runs · 2 tons</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/102.png" alt="Ruturaj Gaikwad" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Ruturaj Gaikwad</span>
+                            </div>
+                            <span class="performer-stat">~337 runs · 1 fifty</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/4540.png" alt="Karthik Sharma" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Karthik Sharma</span>
+                            </div>
+                            <span class="performer-stat">~295 runs · 2 fifties</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/211.png" alt="Shivam Dube" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Shivam Dube</span>
+                            </div>
+                            <span class="performer-stat">~270 runs · Power hitter</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/3497.png" alt="Ayush Mhatre" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Ayush Mhatre</span>
+                            </div>
+                            <span class="performer-stat">~200 runs · Injured (hamstring)</span>
+                        </div>
+                    </div>
+                    <div class="performer-card stagger-item">
+                        <h4><i class="fas fa-bowling-ball"></i> Top Wicket Takers (IPL 2026)</h4>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/3106.png" alt="Anshul Kamboj" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Anshul Kamboj</span>
+                            </div>
+                            <span class="performer-stat">21 wkts · Purple Cap contender</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/975.png" alt="Noor Ahmad" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Noor Ahmad</span>
+                            </div>
+                            <span class="performer-stat">~15 wkts · Spin variations</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/1216.png" alt="Jamie Overton" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Jamie Overton</span>
+                            </div>
+                            <span class="performer-stat">~14 wkts · Pace and bounce</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/970.png" alt="Mukesh Choudhary" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Mukesh Choudhary</span>
+                            </div>
+                            <span class="performer-stat">~8 wkts · Powerplay threat</span>
+                        </div>
+                        <div class="performer-item">
+                            <div class="performer-player-wrap">
+                                <img src="https://documents.iplt20.com/ipl/IPLHeadshot2026/722.png" alt="Akeal Hosein" class="performer-avatar" loading="lazy">
+                                <span class="performer-name">Akeal Hosein</span>
+                            </div>
+                            <span class="performer-stat">~7 wkts · Spin Storm</span>
+                        </div>
+                    </div>
+                    <div class="performer-card stagger-item season-highlights-card">
+                    <h4><i class="fas fa-star"></i> Season Highlights</h4>
+                    <div class="performer-item-grid">
+                        <div class="performer-item">
+                            <span class="performer-name">Jadeja Departure</span>
+                            <span class="performer-stat">Ends 12-season CSK journey</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Samson Trade Impact</span>
+                            <span class="performer-stat">Major mid-season squad boost</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Strong Season Start</span>
+                            <span class="performer-stat">CSK opens 2026 campaign with dominant win</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Home Fortress Form</span>
+                            <span class="performer-stat">Back-to-back wins at Chepauk</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">103-run win vs MI</span>
+                            <span class="performer-stat">Samson’s 101* at Wankhede</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Kamboj Purple Cap Lead</span>
+                            <span class="performer-stat">Emerges as CSK’s top wicket-taker</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Urvil Patel Blitz</span>
+                            <span class="performer-stat">Joint-fastest fifty in IPL history</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Young Talent Breakthrough</span>
+                            <span class="performer-stat">New players step up in crucial matches</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Bowling Dominance</span>
+                            <span class="performer-stat">CSK bowlers restrict top teams consistently</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Mid-Season Momentum Shift</span>
+                            <span class="performer-stat">Key winning streak revives playoff hopes</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Playoff Qualification Push</span>
+                            <span class="performer-stat">Strong finish in league stage</span>
+                        </div>
+                        <div class="performer-item">
+                            <span class="performer-name">Season Conclusion Review</span>
+                            <span class="performer-stat">Mixed but promising rebuilding year</span>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </section>
+        <section id="dhoni">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Building the CSK Era: Dhoni's Journey with the Yellow Army</h2></div>
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>January 2008</h4>
+                            <p>CSK founded as an IPL franchise. MS Dhoni was appointed as captain, beginning his journey to build a resilient team culture focused on consistency and teamwork.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h4>April 25, 2010</h4>
+                            <p>CSK wins first IPL title, defeating Mumbai Indians by 22 runs in the final at DY Patil Stadium, Navi Mumbai. Dhoni's leadership shines in high-pressure moments.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>September 26, 2010</h4>
+                            <p>CSK clinches inaugural Champions League T20 title, beating Warriors by 8 wickets in the final at The Wanderers Stadium, Johannesburg.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h4>May 28, 2011</h4>
+                            <p>CSK secures back-to-back IPL titles, defeating Royal Challengers Bangalore by 58 runs in the final at MA Chidambaram Stadium, Chennai.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>October 4, 2014</h4>
+                            <p>CSK wins second CLT20 title, defeating Kolkata Knight Riders by 8 wickets in the final at M. Chinnaswamy Stadium, Bengaluru. Suresh Raina's century seals the victory.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h4>May 27, 2018</h4>
+                            <p>After a two-year suspension, CSK returns triumphantly to win the IPL title, beating Sunrisers Hyderabad by 8 wickets in the final at Wankhede Stadium, Mumbai.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>October 15, 2021</h4>
+                            <p>CSK claims fourth IPL trophy, defeating Kolkata Knight Riders by 27 runs in the final at Dubai International Cricket Stadium, UAE.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item right">
+                        <div class="timeline-content">
+                            <h4>May 29, 2023</h4>
+                            <p>CSK achieves a historic fifth IPL title, tying Mumbai Indians' record, by defeating Gujarat Titans in a rain-affected final at Narendra Modi Stadium, Ahmedabad.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left">
+                        <div class="timeline-content">
+                            <h4>2008–2023</h4>
+                            <p>Under Dhoni's captaincy, CSK amasses 7 major trophies: 5 IPL titles and 2 CLT20 wins, establishing an era of dominance and fan loyalty.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="dhoni-video">
+                    <h3 class="center-text">A Tribute to CSK's Glorious Era</h3>
+                    <div class="video-container">
+                        <video class="video-player" controls preload="metadata">
+                            <source src="./MSD.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="image-gallery">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">CSK Gallery: Iconic Moments</h2></div>
+                <div class="gallery-container">
+                    <div class="gallery-item stagger-item">
+                        <img src="./Matheww Hayden.png" alt="Matheww Hayden" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Matthew Hayden – The Power Hitter</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Brendon McCullum.jpg" alt="Brendon McCullum" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Brendon McCullum – The Fearless Opener</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Michael Hussey.jpg" alt="Michael Hussey" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Michael Hussey – Mr. Cricket</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Albie Morkel.jpg" alt="Albie Morkel" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Albie Morkel – The Power All-Rounder</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Suresh Raina.jpg" alt="Suresh Raina" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Suresh Raina – Mr. IPL</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Murali Vijay.jpg" alt="Murali Vijay" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Murali Vijay – The Chennai Classic</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Badrinath.webp" alt="Badrinath" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Subramaniam Badrinath – The Dependable Anchor</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./anirudha-srikanth.webp" alt="Anirudha Srikanth" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Anirudha Srikanth – The Unsung Roar of Yellove</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./balaji.jpg" alt="Lakshmipathy Balaji" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Lakshmipathy Balaji – The Silent Strike of 2008</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Muttiah Muralitharan.webp" alt="Muttiah Muralitharan" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Muttiah Muralitharan – The Spin Legend</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Mohit Sharma.jpg" alt="Mohit Sharma" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Mohit Sharma – CSK's Reliable Seamer</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Doug Bollinger.avif" alt="Doug Bollinger" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Doug Bollinger – Left Arm Thunder</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Dwayne Smith.webp" alt="Dwayne Smith" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Dwayne Smith – The Explosive Opener</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Ashish Nehra.jpg" alt="Ashish Nehra" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Ashish Nehra – The Experienced Campaigner</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./R-Ashwin.jpg" alt="R-Ashwin" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Ravichandran Ashwin – The Spin Maestro</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Bravo.jpg" alt="Bravo" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Dwayne Bravo – The Ultimate All-Rounder</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Faf - Duplesis.jpg" alt="Faf - Duplesis" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Faf du Plessis – The Power-Packed Performer</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Shane Watson.jpg" alt="Shane Watson" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Shane Watson – The Big Match Hero</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Ambati Rayudu.jpg" alt="Ambati Rayudu" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Ambati Rayudu – The Versatile Striker</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Imran Tahir.jpeg" alt="Imran Tahir" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Imran Tahir – The Passionate Spinner</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Shardul Thakur.jpg" alt="Shardul Thakur" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Shardul Thakur – The Breakthrough Specialist</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Deepak Chahar.jpeg" alt="Deepak Chahar" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Deepak Chahar – The Swing Specialist</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Ruturaj.jpg" alt="Ruturaj" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Ruturaj Gaikwad – The Rising Star</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./moeen-ali.webp" alt="Moeen Ali" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Moeen Ali – Match-Winning Calm</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Devon Conway.jpg" alt="Devon Conway" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Devon Conway – The Classy Opener</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Shivam Dube.jpg" alt="Shivam Dube" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Shivam Dube – The Power Striker</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Ajinkya Rahane.webp" alt="Ajinkya Rahane" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Ajinkya Rahane – The Elegant Anchor</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Tushar Deshpande.jpg" alt="Tushar Deshpande" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Tushar Deshpande – The Swing Maestro</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./2023-celebration.jpg" alt="2023-celebration" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>A Moment of Glory – Dhoni Lifts Jadeja</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./2023-celebration1.jpg" alt="2023-celebration1" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>CSK Champions – IPL 2023</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Pathirana.jpg" alt="Pathirana" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Matheesha Pathirana – The Yorker King</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Samcurran.jpg" alt="Samcurran" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Sam Curran – The All-Round Gamechanger</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Khaleel Ahmed.webp" alt="Khaleel Ahmed" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Khaleel Ahmed – Powerplay Specialist</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Anshul Kamboj.jpg" alt="Anshul Kamboj" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Anshul Kamboj – The Seam Sniper</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/48/0e/65/480e65433fd654b23ba33e53ee09290e.jpg" alt="Ayushmhatre" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay"><h4>Ayush Mhatre – The Emerging Talent</h4></div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/de/13/ab/de13ab5ab83e7bc3b5f228315787b886.jpg" alt="Dewald Brevis" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Dewald Brevis – Baby AB in Yellow</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/19/30/a7/1930a70738cf4bf55b08269d94f6093a.jpg" alt="Noor Ahmad" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Noor Ahmad – The Spin Wizard of Chepauk</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/54/6a/ac/546aac74f8bfe025a96b8417c63df61c.jpg" alt="Sanju Samson" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Sanju Samson – CSK's Run Machine of 2026</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/c2/80/76/c2807620aed0e13b7475c84530a29787.jpg" alt="Jamie Overton" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Jamie Overton – The English Powerhouse</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/3b/b9/21/3bb9211fc045354e6688dd4744823117.jpg" alt="Akeal Hosein" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Akeal Hosein – Caribbean Spin Maestro</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/1b/bd/d0/1bbdd0e0a9ad0d44920cef0273382272.jpg" alt="Sarfaraz Khan" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Sarfaraz Khan – The Middle-Order Maestro</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Kartik.jpeg" alt="Kartik Sharma" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Kartik Sharma – CSK's Young Wicket-Keeping Talent</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://i.pinimg.com/736x/77/3b/42/773b42427b6eb7083fa341cd87139da7.jpg" alt="Urvil Patel" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Urvil Patel – Fearless Keeper, Fearless Batter</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="./Mukesh.jpeg" alt="Mukesh Choudhary" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Mukesh Choudhary – Swing Specialist of the Yellow Army</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item stagger-item">
+                        <img src="https://media.crictracker.com/media/attachments/1777994846025_Gurjapneet-Singh-.jpeg" alt="Gurjapneet Singh" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <h4>Gurjapneet Singh – CSK's Rising Pace Prospect</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="anthem">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">CSK Anthem: Whistle Podu</h2></div>
+                <video class="video-player" controls preload="metadata">
+                            <source src="./Anthem.mp4" type="video/mp4">
+                            Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <div class="logo" style="justify-content: center; margin-bottom: 1.5rem;">
+                <div class="logo-icon"><img src="https://iconape.com/wp-content/files/bj/331933/png/chennai-super-kings-logo.png" alt="CSK Logo"></div>
+                Chennai <span>Super Kings</span>
+            </div>
+            <p class="center-text">Whistle Podu! The pride of Chennai, the heartbeat of the Yellow Army</p>
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/aditthan-j-k-238767324/" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/aditthan_jk/?hl=en" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/AditthanJK" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="center-text">&copy; <span id="currentYear"></span> Chennai Super Kings. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    
+    <div id="sanjuModal">
+        <div class="sanju-modal-inner">
+            <span class="close-sanju" onclick="closeSanjuModal()">&times;</span>
+            <img src="https://i.pinimg.com/736x/9a/99/8a/9a998a4f321222a35473c863a606bcb3.jpg" alt="Sanju Samson Wicketkeeping">
+            <div class="sanju-modal-info">
+                <h3>Sanju Samson</h3>
+                <p class="subtitle">Wicket Keeper · IPL 2026 · Star Signing</p>
+                <div class="stat-item"><span class="stat-label">Catches</span><span class="stat-value">4</span></div>
+                <div class="stat-item"><span class="stat-label">Stumpings</span><span class="stat-value">2</span></div>
+                <div class="stat-item"><span class="stat-label">Total Dismissals</span><span class="stat-value">6</span></div>
+                <div class="stat-item"><span class="stat-label">Innings / Matches</span><span class="stat-value">14 / 14</span></div>
+                <div class="stat-item"><span class="stat-label">IPL 2026 Runs</span><span class="stat-value">~477</span></div>
+                <div class="stat-item"><span class="stat-label">Centuries in 2026</span><span class="stat-value">2</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImg">
+    </div>
+
+    <script>
+        function openSanjuModal() {
+            document.getElementById('sanjuModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeSanjuModal() {
+            document.getElementById('sanjuModal').style.display = 'none';
+            document.body.style.overflow = '';
+        }
+        document.getElementById('sanjuModal').addEventListener('click', function(e) {
+            if (e.target === this) closeSanjuModal();
+        });
+        const menuToggle = document.getElementById('menuToggle'), navMenu = document.getElementById('navMenu');
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            menuToggle.classList.toggle('active');
+        });
+        const dropdowns = document.querySelectorAll('.dropdown a:not(.dropdown-menu a)');
+        dropdowns.forEach(dropdown => {
+            dropdown.addEventListener('click', (e) => {
+                if (window.innerWidth <= 768) {
+                    e.preventDefault();
+                    const parentLi = dropdown.closest('.dropdown');
+                    parentLi.classList.toggle('active');
+                }
+            });
+        });
+        document.querySelectorAll('nav ul li a, .dropdown-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    navMenu.classList.remove('active');
+                    menuToggle.classList.remove('active');
+                    document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
+                }
+            });
+        });
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', e => {
+                e.preventDefault();
+                const target = document.querySelector(anchor.getAttribute('href'));
+                if (target) {
+                    const header = document.getElementById('header');
+                    const offsetTop = target.offsetTop - header.offsetHeight;
+                    window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+                }
+            });
+        });
+        const sections = document.querySelectorAll('section[id]');
+        const mainNavLinks = document.querySelectorAll('nav > ul > li > a');
+        const navMap = {
+            'hero': '#hero',
+            'history': '#history',
+            'leadership': '#history',
+            'jersey': '#history',
+            'home-ground': '#history',
+            'captains': '#history',
+            'top-batters': '#top-batters',
+            'top-bowlers': '#top-batters',
+            'top-allrounders': '#top-batters',
+            'top-wicketkeepers': '#top-batters',
+            'highest-scores': '#highest-scores',
+            'squad': '#squad',
+            'season-review': '#season-review',
+            'dhoni': '#dhoni',
+            'image-gallery': '#image-gallery',
+            'anthem': '#anthem'
+        };
+        function updateActiveNav() {
+            let current = 'hero';
+            const scrollPos = window.pageYOffset + 100;
+            sections.forEach(section => {
+                if (section.offsetTop <= scrollPos) current = section.id;
+            });
+            const targetHref = navMap[current];
+            if (targetHref) {
+                mainNavLinks.forEach(link => link.classList.remove('active'));
+                const activeLink = document.querySelector(`nav a[href="${targetHref}"]`);
+                if (activeLink) activeLink.classList.add('active');
+            }
+        }
+        let ticking = false;
+        function updateScroll() {
+            if (!ticking) {
+                requestAnimationFrame(() => {
+                    document.getElementById('header').classList.toggle('scrolled', window.scrollY > 100);
+                    const backToTop = document.getElementById('backToTop');
+                    const scrollY = window.scrollY;
+                    const windowHeight = window.innerHeight;
+                    const documentHeight = document.documentElement.scrollHeight;
+                    const scrolledToBottom = scrollY + windowHeight >= documentHeight - 50;
+                    backToTop.classList.toggle('visible', scrollY > 100 && !scrolledToBottom);
+                    updateActiveNav();
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        }
+        window.addEventListener('scroll', updateScroll);
+        document.getElementById('backToTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => { entry.target.classList.add('animate'); }, index * 100);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.player-card, .score-card, .leadership-card, .gallery-item, .captain-card, .season-stat-card, .performer-card').forEach(el => {
+            el.classList.add('stagger-item');
+            observer.observe(el);
+        });
+        const videos = document.querySelectorAll('video');
+        const videoObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) entry.target.pause();
+            });
+        }, { threshold: 0.5 });
+        videos.forEach(video => videoObserver.observe(video));
+        window.addEventListener('load', () => { updateActiveNav(); });
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
+            }
+        });
+
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImg');
+        const closeBtn = document.querySelector('.close');
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const img = item.querySelector('.gallery-img');
+                modal.style.display = 'block';
+                modalImg.src = img.src;
+                modalImg.alt = img.alt;
+            });
+        });
+        closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+        window.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+    </script>
+</body>
+</html>
