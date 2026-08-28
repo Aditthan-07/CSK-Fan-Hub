@@ -12,13 +12,15 @@
 
 # 🏏 Chennai Super Kings | Official Fan Hub 2026
 
-**A premium, single-page fan tribute website for the Chennai Super Kings — the most beloved franchise in IPL history.**
+**A premium, high-performance, single-page fan tribute application celebrating the Chennai Super Kings — the most successful and beloved franchise in IPL history.**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Responsive](https://img.shields.io/badge/Responsive-Design-FFD700?style=for-the-badge)
-![No Framework](https://img.shields.io/badge/Vanilla-JS-yellow?style=for-the-badge)
+![Vanilla JS](https://img.shields.io/badge/Vanilla-JS-yellow?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 
 > *"Whistle Podu! The pride of Chennai, the heartbeat of the Yellow Army."*
 
@@ -28,9 +30,13 @@
 
 ## 📌 Overview
 
-The **CSK Fan Hub** is a visually immersive, fully responsive tribute website dedicated to the Chennai Super Kings cricket franchise. Built entirely with vanilla HTML, CSS, and JavaScript — no frameworks, no build tools — it delivers a premium, app-like experience right in the browser.
+The **CSK Fan Hub** is an immersive, high-performance web experience crafted with deep affection for the Chennai Super Kings cricket team. Engineered using pure modern HTML5, CSS3, and ES6+ JavaScript, it delivers a slick, app-like responsive experience without relying on external heavy frameworks or bundlers.
 
-From the club's decorated history and iconic leadership to live IPL 2026 squad details, player stats, records, and a photo gallery, this site is a comprehensive digital home for every CSK supporter.
+### 🌟 Why CSK Fan Hub?
+- **Complete Digital Tribute**: Covers the club's glorious history, iconic trophies, captaincy eras, detailed 2026 squad roster, and match scorecards.
+- **Dedicated Legend Tribute**: Features a specialized interactive career timeline for **MS Dhoni** and key franchise leaders.
+- **Interactive Multimedia**: Embedded Whistle Podu anthem player, interactive photo gallery with full-screen lightbox modal, and interactive fan feedback.
+- **Lightning Fast Performance**: Zero external JavaScript frameworks, native scroll observers, optimized CSS glassmorphism, and minimal memory footprint.
 
 ---
 
