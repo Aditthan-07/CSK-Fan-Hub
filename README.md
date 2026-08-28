@@ -43,43 +43,34 @@ The **CSK Fan Hub** is an immersive, high-performance web experience crafted wit
 ## ✨ Features
 
 ### 🎨 Design & UX
-- **Full-viewport hero** with a cinematic background, 3D-tilting team image, and animated headline
-- **Glassmorphism cards** throughout — frosted-glass UI components with gold border accents
-- **CSK color palette** — gold (`#FFD700`) over deep dark backgrounds, channeling the Yellow Army identity
-- **Arima Madurai** serif typeface for an elegant, regional character
-- **Scroll-driven animations** — cards and sections fade/slide in via `IntersectionObserver`
-- **Sticky navigation** that compacts on scroll with active-section highlighting
-- **Smooth scroll** to all anchor sections
-- **Back-to-top button** that hides near the footer
-- Fully **responsive layout** — optimized for mobile, tablet, and desktop
+- **Full-viewport Hero**: Cinematic background with team image, badge highlights, and interactive call-to-action buttons.
+- **Glassmorphism Theme**: Premium dark theme (`#0d0d0d`) with frosted glass containers and signature CSK gold (`#FFD700`) accents.
+- **Typography & Aesthetics**: Styled with the *Arima Madurai* serif typeface for an authentic Tamil Nadu regional character.
+- **Scroll-driven Animations**: Staggered fade and slide effects powered by `IntersectionObserver`.
+- **Sticky & Adaptive Header**: Auto-compacting navigation bar with dynamic active-section highlighting and mobile hamburger menu.
+- **Enhanced Mobile Experience**: Touch-optimized hit targets, responsive grids, and zero horizontal overflow across devices.
 
-### 📖 Content Sections
+### 📖 Content Sections & Highlights
 
-| Section | Description |
+| Section | Feature Highlights |
 |---|---|
-| **Hero** | Full-screen landing with team image and CTA buttons |
-| **History** | Club origins, trophies, home ground (Chepauk), and iconic jersey |
-| **Leadership** | Cards for Head Coach Stephen Fleming and CEO Kasi Viswanathan |
-| **Captains** | Visual showcase of all CSK captains across seasons |
-| **Top Performers** | Tabs for Top Batters, Bowlers, All-rounders, and Wicket-keepers |
-| **Highest Scores** | Scorecards of memorable CSK innings with match context |
-| **Squad 2026** | Full IPL 2026 roster — batters, bowlers, all-rounders, WKs — with animated player cards |
-| **Season Review** | IPL 2026 season stats, match-by-match results, and key performers |
-| **MS Dhoni Tribute** | Dedicated tribute page with career timeline |
-| **Image Gallery** | Clickable photo gallery with lightbox modal viewer |
-| **Anthem** | Embedded "Whistle Podu" anthem video player |
+| **Hero** | High-impact welcome, official chant, and direct navigation links |
+| **History & Trophies** | Franchise origin story, 5 IPL trophy victories, Chepauk stadium details, and iconic jersey showcase |
+| **Leadership** | Profiles for Head Coach Stephen Fleming & CEO Kasi Viswanathan |
+| **Captaincy Eras** | Interactive era breakdown from MS Dhoni to Ruturaj Gaikwad |
+| **Top Performers** | Filterable performance cards for Batters, Bowlers, All-rounders, and Wicket-keepers |
+| **Squad 2026** | Complete IPL 2026 roster with interactive squad role tabs and search capability |
+| **MS Dhoni Tribute** | Special career timeline, statistics, and legend tribute showcase |
+| **Photo Gallery** | High-resolution image grid with full-screen lightbox modal preview |
+| **Official Anthem** | HTML5 video player for "Whistle Podu" anthem with auto-pause on scroll |
+| **Fan Club Registration** | Interactive fan registration form with real-time input validation and feedback |
 
 ### ⚙️ Technical Highlights
-- **Zero dependencies** — pure HTML/CSS/JS, no npm, no bundler
-- **CSS custom properties** for consistent theming across the entire stylesheet
-- **`IntersectionObserver` API** for scroll-based stagger animations
-- **`requestAnimationFrame`-throttled scroll handler** for silky performance
-- **Dropdown navigation** with mobile hamburger menu and touch-friendly toggle
-- **Lightbox modal** for full-screen image viewing
-- **Sanju Samson stats modal** with detailed wicket-keeping data
-- **Video player** with auto-pause on scroll via `IntersectionObserver`
-- **Active nav link** tracking mapped across all sections
-- **Dynamic copyright year** via JavaScript
+- **Zero Dependencies**: Pure HTML5, CSS3, and ES6+ JavaScript — no build steps or heavy node modules needed.
+- **Form Input Validation**: Robust regex-backed email validation, input sanitization, and visual error feedback.
+- **Modular JS Architecture**: Clean `CSKApp` module organizing event listeners, scroll observers, and modal handlers.
+- **Accessibility & ARIA**: ARIA landmarks, keyboard accessibility (`Tab`/`Esc` modal controls), and screen-reader readiness.
+- **IntersectionObserver API**: Throttled scroll monitoring for active links and video auto-pause.
 
 ---
 
