@@ -118,14 +118,28 @@ Since it's a single HTML file, it can be deployed to any static host:
 
 ---
 
-## 📸 Screenshots
+## 📸 Screenshots & UI Showcase
 
-| Section | Preview |
-|---|---|
-| Hero | Full-viewport CSK team celebration image with animated headline |
-| Squad | Glassmorphism player cards with hover animation |
-| Gallery | Photo grid with lightbox viewer |
-| Timeline | MSD career tribute with vertical scrolling timeline |
+```
++-------------------------------------------------------------------------+
+| [CSK LOGO]  Home  History  Squad 2026  Dhoni  Gallery  [Join Fan Club]  |
++-------------------------------------------------------------------------+
+|                                                                         |
+|                CHENNAI SUPER KINGS - OFFICIAL FAN HUB 2026              |
+|                   "Whistle Podu! The Yellow Army Pride"                 |
+|                                                                         |
+|      [ Explore Squad Roster ]        [ Watch Official Anthem ]          |
+|                                                                         |
++-------------------------------------------------------------------------+
+```
+
+| Interface Section | Key Features & Visual Layout | Image Asset |
+|---|---|---|
+| **Hero Landing** | Cinematic team celebration image, animated gold typography, glassmorphism call-to-action buttons | `CSK Team Celebration.jpg` |
+| **Squad Roster 2026** | Grid of glassmorphism player cards with gold border glow on hover, player roles & badges | `Ruturaj Gaikwad.jpg`, `MS Dhoni.jpg` |
+| **MS Dhoni Tribute** | Vertical timeline with frosted glass cards detailing career milestones from 2008 to 2026 | `Chinna Thala.jpg`, `MSD.mp4` |
+| **Photo Gallery & Lightbox** | Responsive image grid with full-screen lightbox modal viewer on click | `2023-celebration.jpg`, `CSK Trophy Celebration.jpg` |
+| **Interactive Fan Club** | Contact & registration card with real-time input validation and feedback toast alerts | Dynamic Form UI |
 
 ---
 
