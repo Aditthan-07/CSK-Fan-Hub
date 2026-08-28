@@ -1,0 +1,33 @@
+{
+  "name": "csk-fan-hub",
+  "version": "1.0.0",
+  "description": "Official Chennai Super Kings Fan Hub — Updated 2026 Squad, Player Profiles, Records & Fan Tribute",
+  "main": "Index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -p 3000",
+    "test": "echo \"Error: no test specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aditthan-07/CSK-Fan-Hub.git"
+  },
+  "keywords": [
+    "csk",
+    "chennai-super-kings",
+    "ipl-2026",
+    "cricket",
+    "ms-dhoni",
+    "whistle-podu",
+    "yellow-army"
+  ],
+  "author": "Aditthan J K",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Aditthan-07/CSK-Fan-Hub/issues"
+  },
+  "homepage": "https://github.com/Aditthan-07/CSK-Fan-Hub#readme",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
