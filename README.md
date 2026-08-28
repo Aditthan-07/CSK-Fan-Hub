@@ -77,44 +77,66 @@ The **CSK Fan Hub** is an immersive, high-performance web experience crafted wit
 ## 🗂️ Project Structure
 
 ```
-csk-fan-hub/
-│
-├── Index.html              # Main (and only) file — all HTML, CSS & JS
-├── CSK Team Celebration.jpg  # Hero section team image
-└── Anthem.mp4              # Whistle Podu anthem video
-```
+## 🗂️ Project Structure
 
-> **Self-contained build:** All styles and scripts are inlined within `Index.html`. External resources (Google Fonts, Font Awesome icons, player images) are loaded via CDN.
+```
+CSK-Fan-Hub/
+├── Index.html                  # Main application entry point (HTML, CSS, JS)
+├── package.json                # Project metadata & npm dev scripts
+├── .gitignore                  # Git exclusion rules
+├── .editorconfig               # Code styling & editor specifications
+├── README.md                   # Complete project documentation
+├── CSK Team Celebration.jpg     # Hero section team banner image
+├── CSK Trophy Celebration.jpg   # Trophy celebration image asset
+└── Anthem.mp4                  # Whistle Podu official video anthem
+```
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Getting Started & Local Setup
 
-No installation required. This is a pure static site.
+### Prerequisites & Compatibility
+- **Browser**: Any modern browser (Chrome 80+, Firefox 75+, Safari 13.1+, Edge 80+)
+- **Node.js** *(Optional)*: v14+ for running local dev server via npm scripts
 
-### Run Locally
-
+### Option 1: Quick Run via NPM / Node
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/csk-fan-hub.git
+git clone https://github.com/Aditthan-07/CSK-Fan-Hub.git
 
-# Navigate into the project folder
-cd csk-fan-hub
+# Navigate into project directory
+cd CSK-Fan-Hub
 
-# Open in browser
-open Index.html
-# OR simply double-click Index.html in your file explorer
+# Start local server on port 3000
+npm run dev
+# Or run default serve command:
+npm start
 ```
+Then open `http://localhost:3000` in your browser.
 
-### Deploy
+### Option 2: Python Built-in Server
+```bash
+# Python 3
+python -m http.server 8000
+```
+Then open `http://localhost:8000` in your browser.
 
-Since it's a single HTML file, it can be deployed to any static host:
+### Option 3: VS Code Live Server / Direct Browser
+- Open `Index.html` directly in your browser by double-clicking the file in file explorer, OR
+- Right-click `Index.html` in VS Code and select **"Open with Live Server"**.
 
-| Platform | Steps |
+---
+
+## 🌐 Deployment Instructions
+
+Deploying the static application is instant and free across major cloud platforms:
+
+| Target Platform | Deployment Steps |
 |---|---|
-| **GitHub Pages** | Push to repo → Settings → Pages → Deploy from branch |
-| **Netlify** | Drag & drop the project folder onto netlify.com/drop |
-| **Vercel** | `vercel --prod` from project root |
+| **GitHub Pages** | Push to `main` branch → Repository **Settings** → **Pages** → Source: `Deploy from a branch` (`main` / root) |
+| **Vercel** | Run `npx vercel` in project directory or import repository on [vercel.com](https://vercel.com) |
+| **Netlify** | Drag & drop folder onto [app.netlify.com/drop](https://app.netlify.com/drop) or connect GitHub repo |
+| **Render** | Create new **Static Site** → Connect repo → Build Command: *(None)*, Publish Directory: `.` |
 
 ---
 
