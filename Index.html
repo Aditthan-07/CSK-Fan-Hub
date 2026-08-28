@@ -1635,27 +1635,98 @@
         .anthem-nav-btn::after {
             display: none !important;
         }
-        .season-highlights-card .performer-item-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 0 2rem;
+        /* Fan Club Form & Input Validation Styles */
+        #fan-club {
+            background: rgba(26, 26, 26, 0.85);
+            position: relative;
         }
-        @media (max-width: 900px) {
-            .season-highlights-card .performer-item-grid {
-                grid-template-columns: 1fr;
-            }
+        .fan-form-card {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 2.5rem;
+            max-width: 680px;
+            margin: 0 auto;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 12px 32px rgba(0,0,0,0.3);
         }
-        .section-season-tag {
-            display: inline-block;
-            background: rgba(255,215,0,0.15);
+        .form-group {
+            margin-bottom: 1.5rem;
+            position: relative;
+            text-align: left;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--light-gray);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        .form-control {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            border-radius: 8px;
+            background: rgba(13, 13, 13, 0.7);
+            border: 1.5px solid rgba(255, 255, 255, 0.2);
+            color: var(--light);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition);
+            outline: none;
+        }
+        .form-control:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 12px rgba(255, 215, 0, 0.25);
+        }
+        .form-control.is-invalid {
+            border-color: #ff5252 !important;
+            background: rgba(255, 82, 82, 0.05);
+        }
+        .form-control.is-valid {
+            border-color: #4caf50 !important;
+            background: rgba(76, 175, 80, 0.05);
+        }
+        .invalid-feedback {
+            color: #ff5252;
+            font-size: 0.85rem;
+            margin-top: 0.4rem;
+            display: none;
+        }
+        .form-control.is-invalid ~ .invalid-feedback {
+            display: block;
+        }
+        /* Toast Notification */
+        .toast-notification {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: rgba(13, 13, 13, 0.95);
+            border: 1px solid var(--primary);
+            color: var(--light);
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            z-index: 3000;
+            transform: translateY(150%);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .toast-notification.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+        .toast-notification.error {
+            border-color: #ff5252;
+        }
+        .toast-notification i {
+            font-size: 1.25rem;
             color: var(--primary);
-            border: 1px solid rgba(255,215,0,0.3);
-            padding: 0.2rem 0.7rem;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            margin-left: 0.8rem;
-            vertical-align: middle;
+        }
+        .toast-notification.error i {
+            color: #ff5252;
         }
     </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -3125,6 +3196,43 @@
                 </div>
             </div>
         </section>
+        <section id="fan-club">
+            <div class="container">
+                <div class="section-header"><h2 class="center-text">Join the Yellow Army Fan Club 💛</h2></div>
+                <div class="fan-form-card">
+                    <form id="fanClubForm" novalidate>
+                        <div class="form-group">
+                            <label for="fanName"><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" id="fanName" class="form-control" placeholder="Enter your full name" required minlength="2">
+                            <div class="invalid-feedback">Please enter your full name (minimum 2 characters).</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="fanEmail"><i class="fas fa-envelope"></i> Email Address *</label>
+                            <input type="email" id="fanEmail" class="form-control" placeholder="example@domain.com" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="favPlayer"><i class="fas fa-star"></i> All-Time Favorite CSK Player</label>
+                            <select id="favPlayer" class="form-control">
+                                <option value="dhoni">MS Dhoni (Thala)</option>
+                                <option value="raina">Suresh Raina (Chinna Thala)</option>
+                                <option value="ruturaj">Ruturaj Gaikwad (Captain)</option>
+                                <option value="jadeja">Ravindra Jadeja (Sir Jadeja)</option>
+                                <option value="samson">Sanju Samson</option>
+                                <option value="bravo">Dwayne Bravo</option>
+                                <option value="other">Other CSK Champion</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="fanMessage"><i class="fas fa-comment"></i> Your Message / Chant *</label>
+                            <textarea id="fanMessage" class="form-control" rows="4" placeholder="Share your love for CSK! (min 10 characters)" required minlength="10"></textarea>
+                            <div class="invalid-feedback">Please enter a message or chant of at least 10 characters.</div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;"><i class="fas fa-paper-plane"></i> Submit Fan Pledge</button>
+                    </form>
+                </div>
+            </div>
+        </section>
         <section id="anthem">
             <div class="container">
                 <div class="section-header"><h2 class="center-text">CSK Anthem: Whistle Podu</h2></div>
@@ -3311,7 +3419,75 @@
             });
         });
         closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
-        window.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+        // Form Validation & Toast Notification
+        const fanForm = document.getElementById('fanClubForm');
+        if (fanForm) {
+            const fanName = document.getElementById('fanName');
+            const fanEmail = document.getElementById('fanEmail');
+            const fanMessage = document.getElementById('fanMessage');
+
+            function showToast(message, isError = false) {
+                let toast = document.getElementById('toastNotification');
+                if (!toast) {
+                    toast = document.createElement('div');
+                    toast.id = 'toastNotification';
+                    toast.className = 'toast-notification';
+                    document.body.appendChild(toast);
+                }
+                toast.className = `toast-notification ${isError ? 'error' : ''}`;
+                toast.innerHTML = `<i class="fas ${isError ? 'fa-exclamation-circle' : 'fa-check-circle'}"></i> <span>${message}</span>`;
+                toast.classList.add('show');
+                setTimeout(() => { toast.classList.remove('show'); }, 4000);
+            }
+
+            function validateEmail(email) {
+                return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+            }
+
+            function validateField(field) {
+                let isValid = true;
+                if (field.id === 'fanName') {
+                    isValid = field.value.trim().length >= 2;
+                } else if (field.id === 'fanEmail') {
+                    isValid = validateEmail(field.value);
+                } else if (field.id === 'fanMessage') {
+                    isValid = field.value.trim().length >= 10;
+                }
+
+                if (!isValid) {
+                    field.classList.add('is-invalid');
+                    field.classList.remove('is-valid');
+                } else {
+                    field.classList.remove('is-invalid');
+                    field.classList.add('is-valid');
+                }
+                return isValid;
+            }
+
+            [fanName, fanEmail, fanMessage].forEach(input => {
+                if (input) {
+                    input.addEventListener('input', () => validateField(input));
+                    input.addEventListener('blur', () => validateField(input));
+                }
+            });
+
+            fanForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                const isNameValid = validateField(fanName);
+                const isEmailValid = validateField(fanEmail);
+                const isMsgValid = validateField(fanMessage);
+
+                if (isNameValid && isEmailValid && isMsgValid) {
+                    showToast('Whistle Podu! Your Fan Pledge has been received! 💛');
+                    fanForm.reset();
+                    [fanName, fanEmail, fanMessage].forEach(field => {
+                        field.classList.remove('is-valid', 'is-invalid');
+                    });
+                } else {
+                    showToast('Please fix the errors in the form before submitting.', true);
+                }
+            });
+        }
     </script>
 </body>
 </html>
