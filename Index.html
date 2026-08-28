@@ -3283,150 +3283,207 @@
     </div>
 
     <script>
-        function openSanjuModal() {
-            document.getElementById('sanjuModal').style.display = 'block';
-            document.body.style.overflow = 'hidden';
-        }
-        function closeSanjuModal() {
-            document.getElementById('sanjuModal').style.display = 'none';
-            document.body.style.overflow = '';
-        }
-        document.getElementById('sanjuModal').addEventListener('click', function(e) {
-            if (e.target === this) closeSanjuModal();
-        });
-        const menuToggle = document.getElementById('menuToggle'), navMenu = document.getElementById('navMenu');
-        menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('active');
-            menuToggle.classList.toggle('active');
-        });
-        const dropdowns = document.querySelectorAll('.dropdown a:not(.dropdown-menu a)');
-        dropdowns.forEach(dropdown => {
-            dropdown.addEventListener('click', (e) => {
-                if (window.innerWidth <= 768) {
-                    e.preventDefault();
-                    const parentLi = dropdown.closest('.dropdown');
-                    parentLi.classList.toggle('active');
+        /**
+         * CSK Fan Hub - Core Application Architecture
+         */
+        const CSKApp = {
+            navMap: {
+                'hero': '#hero',
+                'history': '#history',
+                'leadership': '#history',
+                'jersey': '#history',
+                'home-ground': '#history',
+                'captains': '#history',
+                'top-batters': '#top-batters',
+                'top-bowlers': '#top-batters',
+                'top-allrounders': '#top-batters',
+                'top-wicketkeepers': '#top-batters',
+                'highest-scores': '#highest-scores',
+                'squad': '#squad',
+                'season-review': '#season-review',
+                'dhoni': '#dhoni',
+                'fan-club': '#fan-club',
+                'image-gallery': '#image-gallery',
+                'anthem': '#anthem'
+            },
+
+            init() {
+                this.initNavigation();
+                this.initScrollHandlers();
+                this.initObservers();
+                this.initModals();
+                this.initFormValidation();
+                this.initKeybindings();
+                document.getElementById('currentYear').textContent = new Date().getFullYear();
+            },
+
+            initNavigation() {
+                const menuToggle = document.getElementById('menuToggle');
+                const navMenu = document.getElementById('navMenu');
+
+                if (menuToggle && navMenu) {
+                    menuToggle.addEventListener('click', () => {
+                        const isExpanded = navMenu.classList.toggle('active');
+                        menuToggle.classList.toggle('active');
+                        menuToggle.setAttribute('aria-expanded', isExpanded);
+                    });
                 }
-            });
-        });
-        document.querySelectorAll('nav ul li a, .dropdown-menu a').forEach(link => {
-            link.addEventListener('click', () => {
-                if (window.innerWidth <= 768) {
-                    navMenu.classList.remove('active');
-                    menuToggle.classList.remove('active');
-                    document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
-                }
-            });
-        });
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', e => {
-                e.preventDefault();
-                const target = document.querySelector(anchor.getAttribute('href'));
-                if (target) {
-                    const header = document.getElementById('header');
-                    const offsetTop = target.offsetTop - header.offsetHeight;
-                    window.scrollTo({ top: offsetTop, behavior: 'smooth' });
-                }
-            });
-        });
-        const sections = document.querySelectorAll('section[id]');
-        const mainNavLinks = document.querySelectorAll('nav > ul > li > a');
-        const navMap = {
-            'hero': '#hero',
-            'history': '#history',
-            'leadership': '#history',
-            'jersey': '#history',
-            'home-ground': '#history',
-            'captains': '#history',
-            'top-batters': '#top-batters',
-            'top-bowlers': '#top-batters',
-            'top-allrounders': '#top-batters',
-            'top-wicketkeepers': '#top-batters',
-            'highest-scores': '#highest-scores',
-            'squad': '#squad',
-            'season-review': '#season-review',
-            'dhoni': '#dhoni',
-            'image-gallery': '#image-gallery',
-            'anthem': '#anthem'
-        };
-        function updateActiveNav() {
-            let current = 'hero';
-            const scrollPos = window.pageYOffset + 100;
-            sections.forEach(section => {
-                if (section.offsetTop <= scrollPos) current = section.id;
-            });
-            const targetHref = navMap[current];
-            if (targetHref) {
-                mainNavLinks.forEach(link => link.classList.remove('active'));
-                const activeLink = document.querySelector(`nav a[href="${targetHref}"]`);
-                if (activeLink) activeLink.classList.add('active');
-            }
-        }
-        let ticking = false;
-        function updateScroll() {
-            if (!ticking) {
-                requestAnimationFrame(() => {
-                    document.getElementById('header').classList.toggle('scrolled', window.scrollY > 100);
-                    const backToTop = document.getElementById('backToTop');
-                    const scrollY = window.scrollY;
-                    const windowHeight = window.innerHeight;
-                    const documentHeight = document.documentElement.scrollHeight;
-                    const scrolledToBottom = scrollY + windowHeight >= documentHeight - 50;
-                    backToTop.classList.toggle('visible', scrollY > 100 && !scrolledToBottom);
-                    updateActiveNav();
-                    ticking = false;
+
+                document.querySelectorAll('.dropdown a:not(.dropdown-menu a)').forEach(dropdown => {
+                    dropdown.addEventListener('click', (e) => {
+                        if (window.innerWidth <= 768) {
+                            e.preventDefault();
+                            const parentLi = dropdown.closest('.dropdown');
+                            parentLi.classList.toggle('active');
+                        }
+                    });
                 });
-                ticking = true;
-            }
-        }
-        window.addEventListener('scroll', updateScroll);
-        document.getElementById('backToTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry, index) => {
-                if (entry.isIntersecting) {
-                    setTimeout(() => { entry.target.classList.add('animate'); }, index * 100);
+
+                document.querySelectorAll('nav ul li a, .dropdown-menu a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        if (window.innerWidth <= 768 && navMenu) {
+                            navMenu.classList.remove('active');
+                            if (menuToggle) {
+                                menuToggle.classList.remove('active');
+                                menuToggle.setAttribute('aria-expanded', 'false');
+                            }
+                            document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
+                        }
+                    });
+                });
+
+                document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', e => {
+                        e.preventDefault();
+                        const target = document.querySelector(anchor.getAttribute('href'));
+                        if (target) {
+                            const header = document.getElementById('header');
+                            const offsetTop = target.offsetTop - (header ? header.offsetHeight : 0);
+                            window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+                        }
+                    });
+                });
+            },
+
+            updateActiveNav() {
+                const sections = document.querySelectorAll('section[id]');
+                const mainNavLinks = document.querySelectorAll('nav > ul > li > a');
+                let current = 'hero';
+                const scrollPos = window.pageYOffset + 100;
+                sections.forEach(section => {
+                    if (section.offsetTop <= scrollPos) current = section.id;
+                });
+                const targetHref = this.navMap[current];
+                if (targetHref) {
+                    mainNavLinks.forEach(link => link.classList.remove('active'));
+                    const activeLink = document.querySelector(`nav a[href="${targetHref}"]`);
+                    if (activeLink) activeLink.classList.add('active');
                 }
-            });
-        }, { threshold: 0.1 });
-        document.querySelectorAll('.player-card, .score-card, .leadership-card, .gallery-item, .captain-card, .season-stat-card, .performer-card').forEach(el => {
-            el.classList.add('stagger-item');
-            observer.observe(el);
-        });
-        const videos = document.querySelectorAll('video');
-        const videoObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) entry.target.pause();
-            });
-        }, { threshold: 0.5 });
-        videos.forEach(video => videoObserver.observe(video));
-        window.addEventListener('load', () => { updateActiveNav(); });
-        window.addEventListener('resize', () => {
-            if (window.innerWidth > 768) {
-                document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
-            }
-        });
+            },
 
-        const modal = document.getElementById('imageModal');
-        const modalImg = document.getElementById('modalImg');
-        const closeBtn = document.querySelector('.close');
-        document.querySelectorAll('.gallery-item').forEach(item => {
-            item.addEventListener('click', () => {
-                const img = item.querySelector('.gallery-img');
-                modal.style.display = 'block';
-                modalImg.src = img.src;
-                modalImg.alt = img.alt;
-            });
-        });
-        closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
-        // Form Validation & Toast Notification
-        const fanForm = document.getElementById('fanClubForm');
-        if (fanForm) {
-            const fanName = document.getElementById('fanName');
-            const fanEmail = document.getElementById('fanEmail');
-            const fanMessage = document.getElementById('fanMessage');
+            initScrollHandlers() {
+                let ticking = false;
+                const header = document.getElementById('header');
+                const backToTop = document.getElementById('backToTop');
 
-            function showToast(message, isError = false) {
+                window.addEventListener('scroll', () => {
+                    if (!ticking) {
+                        requestAnimationFrame(() => {
+                            if (header) header.classList.toggle('scrolled', window.scrollY > 100);
+                            if (backToTop) {
+                                const scrollY = window.scrollY;
+                                const windowHeight = window.innerHeight;
+                                const documentHeight = document.documentElement.scrollHeight;
+                                const scrolledToBottom = scrollY + windowHeight >= documentHeight - 50;
+                                backToTop.classList.toggle('visible', scrollY > 100 && !scrolledToBottom);
+                            }
+                            CSKApp.updateActiveNav();
+                            ticking = false;
+                        });
+                        ticking = true;
+                    }
+                });
+
+                if (backToTop) {
+                    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+                }
+
+                window.addEventListener('load', () => this.updateActiveNav());
+                window.addEventListener('resize', () => {
+                    if (window.innerWidth > 768) {
+                        document.querySelectorAll('.dropdown').forEach(d => d.classList.remove('active'));
+                    }
+                });
+            },
+
+            initObservers() {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry, index) => {
+                        if (entry.isIntersecting) {
+                            setTimeout(() => { entry.target.classList.add('animate'); }, index * 100);
+                        }
+                    });
+                }, { threshold: 0.1 });
+
+                document.querySelectorAll('.player-card, .score-card, .leadership-card, .gallery-item, .captain-card, .season-stat-card, .performer-card').forEach(el => {
+                    el.classList.add('stagger-item');
+                    observer.observe(el);
+                });
+
+                const videoObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (!entry.isIntersecting) entry.target.pause();
+                    });
+                }, { threshold: 0.5 });
+                document.querySelectorAll('video').forEach(video => videoObserver.observe(video));
+            },
+
+            initModals() {
+                const modal = document.getElementById('imageModal');
+                const modalImg = document.getElementById('modalImg');
+                const closeBtn = document.querySelector('.close');
+
+                document.querySelectorAll('.gallery-item').forEach(item => {
+                    item.addEventListener('click', () => {
+                        const img = item.querySelector('.gallery-img');
+                        if (modal && modalImg && img) {
+                            modal.style.display = 'block';
+                            modalImg.src = img.src;
+                            modalImg.alt = img.alt;
+                        }
+                    });
+                });
+
+                if (closeBtn && modal) {
+                    closeBtn.addEventListener('click', () => { modal.style.display = 'none'; });
+                    window.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
+                }
+
+                const sanjuModal = document.getElementById('sanjuModal');
+                if (sanjuModal) {
+                    sanjuModal.addEventListener('click', (e) => {
+                        if (e.target === sanjuModal) window.closeSanjuModal();
+                    });
+                }
+            },
+
+            initKeybindings() {
+                window.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape') {
+                        window.closeSanjuModal();
+                        const modal = document.getElementById('imageModal');
+                        if (modal) modal.style.display = 'none';
+                        const navMenu = document.getElementById('navMenu');
+                        const menuToggle = document.getElementById('menuToggle');
+                        if (navMenu && navMenu.classList.contains('active')) {
+                            navMenu.classList.remove('active');
+                            if (menuToggle) menuToggle.classList.remove('active');
+                        }
+                    }
+                });
+            },
+
+            showToast(message, isError = false) {
                 let toast = document.getElementById('toastNotification');
                 if (!toast) {
                     toast = document.createElement('div');
@@ -3438,56 +3495,71 @@
                 toast.innerHTML = `<i class="fas ${isError ? 'fa-exclamation-circle' : 'fa-check-circle'}"></i> <span>${message}</span>`;
                 toast.classList.add('show');
                 setTimeout(() => { toast.classList.remove('show'); }, 4000);
+            },
+
+            initFormValidation() {
+                const fanForm = document.getElementById('fanClubForm');
+                if (!fanForm) return;
+
+                const fanName = document.getElementById('fanName');
+                const fanEmail = document.getElementById('fanEmail');
+                const fanMessage = document.getElementById('fanMessage');
+
+                const validateEmail = email => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+
+                const validateField = field => {
+                    let isValid = true;
+                    if (field.id === 'fanName') {
+                        isValid = field.value.trim().length >= 2;
+                    } else if (field.id === 'fanEmail') {
+                        isValid = validateEmail(field.value);
+                    } else if (field.id === 'fanMessage') {
+                        isValid = field.value.trim().length >= 10;
+                    }
+
+                    field.classList.toggle('is-invalid', !isValid);
+                    field.classList.toggle('is-valid', isValid);
+                    return isValid;
+                };
+
+                [fanName, fanEmail, fanMessage].forEach(input => {
+                    if (input) {
+                        input.addEventListener('input', () => validateField(input));
+                        input.addEventListener('blur', () => validateField(input));
+                    }
+                });
+
+                fanForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const isNameValid = validateField(fanName);
+                    const isEmailValid = validateField(fanEmail);
+                    const isMsgValid = validateField(fanMessage);
+
+                    if (isNameValid && isEmailValid && isMsgValid) {
+                        CSKApp.showToast('Whistle Podu! Your Fan Pledge has been received! 💛');
+                        fanForm.reset();
+                        [fanName, fanEmail, fanMessage].forEach(field => {
+                            field.classList.remove('is-valid', 'is-invalid');
+                        });
+                    } else {
+                        CSKApp.showToast('Please fix errors in the form before submitting.', true);
+                    }
+                });
             }
+        };
 
-            function validateEmail(email) {
-                return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
-            }
+        // Legacy Global Functions
+        window.openSanjuModal = function() {
+            const m = document.getElementById('sanjuModal');
+            if (m) { m.style.display = 'block'; document.body.style.overflow = 'hidden'; }
+        };
+        window.closeSanjuModal = function() {
+            const m = document.getElementById('sanjuModal');
+            if (m) { m.style.display = 'none'; document.body.style.overflow = ''; }
+        };
 
-            function validateField(field) {
-                let isValid = true;
-                if (field.id === 'fanName') {
-                    isValid = field.value.trim().length >= 2;
-                } else if (field.id === 'fanEmail') {
-                    isValid = validateEmail(field.value);
-                } else if (field.id === 'fanMessage') {
-                    isValid = field.value.trim().length >= 10;
-                }
-
-                if (!isValid) {
-                    field.classList.add('is-invalid');
-                    field.classList.remove('is-valid');
-                } else {
-                    field.classList.remove('is-invalid');
-                    field.classList.add('is-valid');
-                }
-                return isValid;
-            }
-
-            [fanName, fanEmail, fanMessage].forEach(input => {
-                if (input) {
-                    input.addEventListener('input', () => validateField(input));
-                    input.addEventListener('blur', () => validateField(input));
-                }
-            });
-
-            fanForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-                const isNameValid = validateField(fanName);
-                const isEmailValid = validateField(fanEmail);
-                const isMsgValid = validateField(fanMessage);
-
-                if (isNameValid && isEmailValid && isMsgValid) {
-                    showToast('Whistle Podu! Your Fan Pledge has been received! 💛');
-                    fanForm.reset();
-                    [fanName, fanEmail, fanMessage].forEach(field => {
-                        field.classList.remove('is-valid', 'is-invalid');
-                    });
-                } else {
-                    showToast('Please fix the errors in the form before submitting.', true);
-                }
-            });
-        }
+        // Initialize App on DOM Ready
+        document.addEventListener('DOMContentLoaded', () => CSKApp.init());
     </script>
 </body>
 </html>
