@@ -1662,30 +1662,30 @@
 </head>
 <body>
     <div class="back-to-top visible" id="backToTop"><i class="fas fa-arrow-up"></i></div>
-    <header id="header">
+    <header id="header" role="banner">
         <div class="container header-container">
-            <a href="#" class="logo"><div class="logo-icon"><img src="https://iconape.com/wp-content/files/bj/331933/png/chennai-super-kings-logo.png" alt="CSK Logo"></div>Chennai <span>Super Kings</span></a>
-            <div class="menu-toggle" id="menuToggle"><i class="fas fa-bars"></i></div>
-            <nav id="navMenu">
+            <a href="#" class="logo" aria-label="CSK Fan Hub Home"><div class="logo-icon"><img src="https://iconape.com/wp-content/files/bj/331933/png/chennai-super-kings-logo.png" alt="CSK Logo"></div>Chennai <span>Super Kings</span></a>
+            <div class="menu-toggle" id="menuToggle" role="button" aria-expanded="false" aria-label="Toggle Navigation Menu" tabindex="0"><i class="fas fa-bars"></i></div>
+            <nav id="navMenu" role="navigation" aria-label="Main Navigation">
                 <ul>
                     <li><a href="#hero" class="active">Welcome</a></li>
                     <li class="dropdown">
-                        <a href="#history">Our Story <i class="fas fa-chevron-down" style="font-size: 0.8rem; margin-left: 0.5rem;"></i></a>
-                        <ul class="dropdown-menu">
-                            <li><a href="#history">Our Legacy</a></li>
-                            <li><a href="#leadership">Leadership</a></li>
-                            <li><a href="#jersey">Team Jersey</a></li>
-                            <li><a href="#home-ground">Our Fortress</a></li>
-                            <li><a href="#captains">The Captains</a></li>
+                        <a href="#history" aria-haspopup="true" aria-expanded="false">Our Story <i class="fas fa-chevron-down" style="font-size: 0.8rem; margin-left: 0.5rem;"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="#history" role="menuitem">Our Legacy</a></li>
+                            <li><a href="#leadership" role="menuitem">Leadership</a></li>
+                            <li><a href="#jersey" role="menuitem">Team Jersey</a></li>
+                            <li><a href="#home-ground" role="menuitem">Our Fortress</a></li>
+                            <li><a href="#captains" role="menuitem">The Captains</a></li>
                         </ul>
                     </li>
                     <li class="dropdown">
-                        <a href="#top-batters">Players <i class="fas fa-chevron-down" style="font-size: 0.8rem; margin-left: 0.5rem;"></i></a>
-                        <ul class="dropdown-menu">
-                            <li><a href="#top-batters">Batting Legends</a></li>
-                            <li><a href="#top-bowlers">Bowling Maestros</a></li>
-                            <li><a href="#top-allrounders">All-Round Heroes</a></li>
-                            <li><a href="#top-wicketkeepers">Wicketkeeping Wizard</a></li>
+                        <a href="#top-batters" aria-haspopup="true" aria-expanded="false">Players <i class="fas fa-chevron-down" style="font-size: 0.8rem; margin-left: 0.5rem;"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                            <li><a href="#top-batters" role="menuitem">Batting Legends</a></li>
+                            <li><a href="#top-bowlers" role="menuitem">Bowling Maestros</a></li>
+                            <li><a href="#top-allrounders" role="menuitem">All-Round Heroes</a></li>
+                            <li><a href="#top-wicketkeepers" role="menuitem">Wicketkeeping Wizard</a></li>
                         </ul>
                     </li>
                     <li><a href="#highest-scores">Highest Scores</a></li>
