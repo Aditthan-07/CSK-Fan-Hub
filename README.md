@@ -84,40 +84,12 @@ Deploying the static application is instant and free across major cloud platform
 
 ---
 
-## 📸 Screenshots & UI Showcase
+## 🛠️ Tech Stack & Architecture
 
-```
-+-------------------------------------------------------------------------+
-| [CSK LOGO]  Home  History  Squad 2026  Dhoni  Gallery  [Join Fan Club]  |
-+-------------------------------------------------------------------------+
-|                                                                         |
-|                CHENNAI SUPER KINGS - OFFICIAL FAN HUB 2026              |
-|                   "Whistle Podu! The Yellow Army Pride"                 |
-|                                                                         |
-|      [ Explore Squad Roster ]        [ Watch Official Anthem ]          |
-|                                                                         |
-+-------------------------------------------------------------------------+
-```
-
-| Interface Section | Key Features & Visual Layout | Image Asset |
-|---|---|---|
-| **Hero Landing** | Cinematic team celebration image, animated gold typography, glassmorphism call-to-action buttons | `CSK Team Celebration.jpg` |
-| **Squad Roster 2026** | Grid of glassmorphism player cards with gold border glow on hover, player roles & badges | `Ruturaj Gaikwad.jpg`, `MS Dhoni.jpg` |
-| **MS Dhoni Tribute** | Vertical timeline with frosted glass cards detailing career milestones from 2008 to 2026 | `Chinna Thala.jpg`, `MSD.mp4` |
-| **Photo Gallery & Lightbox** | Responsive image grid with full-screen lightbox modal viewer on click | `2023-celebration.jpg`, `CSK Trophy Celebration.jpg` |
-| **Interactive Fan Club** | Contact & registration card with real-time input validation and feedback toast alerts | Dynamic Form UI |
-
----
-
-## 🛠️ Tech Stack
-
-| Technology | Usage |
-|---|---|
-| **HTML5** | Semantic page structure |
-| **CSS3** | Custom properties, Grid, Flexbox, Animations, Glassmorphism |
-| **Vanilla JavaScript** | IntersectionObserver, scroll events, modals, nav logic |
-| **Google Fonts** | Arima Madurai typeface |
-| **Font Awesome** | Social and UI icons |
+- **Frontend Core:** Pure HTML5 with semantic layout and ARIA accessibility standards.
+- **Styling & UI:** CSS3 custom properties, frosted-glass (glassmorphism) components, CSS Grid & Flexbox, smooth animations.
+- **Client Scripting:** Modern vanilla JavaScript (ES6+), native `IntersectionObserver` for performant scroll-driven interactions, and client-side form validation.
+- **Typography & Assets:** Google Fonts (*Arima Madurai*), Font Awesome icons, and responsive multimedia assets.
 
 ---
 
