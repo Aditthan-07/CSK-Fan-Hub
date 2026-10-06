@@ -24,37 +24,13 @@
 
 ---
 
-## ✨ Features
+## ✨ Key Features
 
-### 🎨 Design & UX
-- **Full-viewport Hero**: Cinematic background with team image, badge highlights, and interactive call-to-action buttons.
-- **Glassmorphism Theme**: Premium dark theme (`#0d0d0d`) with frosted glass containers and signature CSK gold (`#FFD700`) accents.
-- **Typography & Aesthetics**: Styled with the *Arima Madurai* serif typeface for an authentic Tamil Nadu regional character.
-- **Scroll-driven Animations**: Staggered fade and slide effects powered by `IntersectionObserver`.
-- **Sticky & Adaptive Header**: Auto-compacting navigation bar with dynamic active-section highlighting and mobile hamburger menu.
-- **Enhanced Mobile Experience**: Touch-optimized hit targets, responsive grids, and zero horizontal overflow across devices.
-
-### 📖 Content Sections & Highlights
-
-| Section | Feature Highlights |
-|---|---|
-| **Hero** | High-impact welcome, official chant, and direct navigation links |
-| **History & Trophies** | Franchise origin story, 5 IPL trophy victories, Chepauk stadium details, and iconic jersey showcase |
-| **Leadership** | Profiles for Head Coach Stephen Fleming & CEO Kasi Viswanathan |
-| **Captaincy Eras** | Interactive era breakdown from MS Dhoni to Ruturaj Gaikwad |
-| **Top Performers** | Filterable performance cards for Batters, Bowlers, All-rounders, and Wicket-keepers |
-| **Squad 2026** | Complete IPL 2026 roster with interactive squad role tabs and search capability |
-| **MS Dhoni Tribute** | Special career timeline, statistics, and legend tribute showcase |
-| **Photo Gallery** | High-resolution image grid with full-screen lightbox modal preview |
-| **Official Anthem** | HTML5 video player for "Whistle Podu" anthem with auto-pause on scroll |
-| **Fan Club Registration** | Interactive fan registration form with real-time input validation and feedback |
-
-### ⚙️ Technical Highlights
-- **Zero Dependencies**: Pure HTML5, CSS3, and ES6+ JavaScript — no build steps or heavy node modules needed.
-- **Form Input Validation**: Robust regex-backed email validation, input sanitization, and visual error feedback.
-- **Modular JS Architecture**: Clean `CSKApp` module organizing event listeners, scroll observers, and modal handlers.
-- **Accessibility & ARIA**: ARIA landmarks, keyboard accessibility (`Tab`/`Esc` modal controls), and screen-reader readiness.
-- **IntersectionObserver API**: Throttled scroll monitoring for active links and video auto-pause.
+- **🏆 Franchise Legacy & Trophies**: Interactive tribute to CSK's 5 IPL championship titles, iconic jerseys, Chepauk fortress history, and franchise leadership.
+- **🦁 Complete 2026 Squad Roster**: Filterable player cards across Batters, Bowlers, All-rounders, and Wicket-keepers with detailed season statistics.
+- **💛 MS Dhoni Legend Tribute**: Dedicated career milestone timeline chronicling "Thala" Dhoni's iconic journey from 2008 to 2026.
+- **🎬 Multimedia & Photo Gallery**: Embedded HTML5 player for the official "Whistle Podu" anthem and an interactive photo gallery with full-screen lightbox modal.
+- **⚡ Modern Vanilla Architecture**: Pure HTML5, CSS3 glassmorphism styling, ES6+ JavaScript, real-time client-side form validation, and responsive mobile design.
 
 ---
 
