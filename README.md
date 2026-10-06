@@ -34,6 +34,15 @@
 
 ---
 
+## 🛠️ Tech Stack
+
+- **Frontend Core:** Pure HTML5 semantic layout with ARIA accessibility.
+- **Styling & UI:** CSS3 custom properties, glassmorphism UI components, CSS Grid & Flexbox.
+- **Interactivity:** Vanilla JavaScript (ES6+), native `IntersectionObserver` scroll triggers, and real-time form validation.
+- **Aesthetics & Media:** Google Fonts (*Arima Madurai*), Font Awesome icons, and optimized multimedia.
+
+---
+
 ## 🗂️ Project Structure
 
 ```text
@@ -71,34 +80,11 @@ cd CSK-Fan-Hub
 
 ---
 
-## 🌐 Deployment Instructions
+## 🌐 Deployment
 
-Deploying the static application is instant and free across major cloud platforms:
-
-| Target Platform | Deployment Steps |
-|---|---|
-| **GitHub Pages** | Push to `main` branch → Repository **Settings** → **Pages** → Source: `Deploy from a branch` (`main` / root) |
-| **Vercel** | Run `npx vercel` in project directory or import repository on [vercel.com](https://vercel.com) |
-| **Netlify** | Drag & drop folder onto [app.netlify.com/drop](https://app.netlify.com/drop) or connect GitHub repo |
-| **Render** | Create new **Static Site** → Connect repo → Build Command: *(None)*, Publish Directory: `.` |
-
----
-
-## 🛠️ Tech Stack & Architecture
-
-- **Frontend Core:** Pure HTML5 with semantic layout and ARIA accessibility standards.
-- **Styling & UI:** CSS3 custom properties, frosted-glass (glassmorphism) components, CSS Grid & Flexbox, smooth animations.
-- **Client Scripting:** Modern vanilla JavaScript (ES6+), native `IntersectionObserver` for performant scroll-driven interactions, and client-side form validation.
-- **Typography & Assets:** Google Fonts (*Arima Madurai*), Font Awesome icons, and responsive multimedia assets.
-
----
-
-## 🙏 Acknowledgements
-
-- All player images sourced from publicly available media
-- CSK logo referenced from [iconape.com](https://iconape.com)
-- IPL 2026 squad and statistics sourced from public cricket databases
-- Inspired by the passion of the **Yellow Army** worldwide
+The web application is live and hosted on **Netlify**:
+- 🔗 **Live Site:** [https://chennai-super-kings-fan-hub.netlify.app/](https://chennai-super-kings-fan-hub.netlify.app/)
+- **Static Hosting:** Compatible with Netlify, GitHub Pages, Vercel, or any static host with zero build configuration required.
 
 ---
 
@@ -108,15 +94,22 @@ Deploying the static application is instant and free across major cloud platform
 B.E. CSE (AIML) — Sri Krishna College of Technology, Coimbatore
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditthan-j-k-238767324/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aditthan_jk/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aditthan-07)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/AditthanJK)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aditthan_jk/)
+
+---
+
+## 🙏 Acknowledgements
+
+- Dedicated to the passion and spirit of the global **Yellow Army**.
+- Media, team emblems, and anthem assets belong to their respective copyright holders.
 
 ---
 
 <div align="center">
 
-**💛 Whistle Podu — Forever Yellow! 💛**
-
+**💛 Whistle Podu — Forever Yellow! 💛**  
 *Made with passion for CSK fans everywhere*
 
 </div>
