@@ -36,54 +36,38 @@
 
 ## 🗂️ Project Structure
 
-```
-## 🗂️ Project Structure
-
-```
+```text
 CSK-Fan-Hub/
-├── Index.html                  # Main application entry point (HTML, CSS, JS)
-├── package.json                # Project metadata & npm dev scripts
-├── .gitignore                  # Git exclusion rules
-├── .editorconfig               # Code styling & editor specifications
-├── README.md                   # Complete project documentation
-├── CSK Team Celebration.jpg     # Hero section team banner image
-├── CSK Trophy Celebration.jpg   # Trophy celebration image asset
-└── Anthem.mp4                  # Whistle Podu official video anthem
+├── Index.html                  # Application entry point (Markup, Styles & Scripts)
+├── package.json                # Project scripts & development dependencies
+├── Anthem.mp4                  # Official Whistle Podu video anthem
+├── CSK Team Celebration.jpg     # Hero banner visual asset
+├── CSK Trophy Celebration.jpg   # Trophy showcase visual asset
+└── README.md                   # Project documentation
 ```
 
 ---
 
-## 🚀 Getting Started & Local Setup
+## 🚀 Quick Start
 
-### Prerequisites & Compatibility
-- **Browser**: Any modern browser (Chrome 80+, Firefox 75+, Safari 13.1+, Edge 80+)
-- **Node.js** *(Optional)*: v14+ for running local dev server via npm scripts
-
-### Option 1: Quick Run via NPM / Node
+### 1. Clone the Repository
 ```bash
-# Clone the repository
 git clone https://github.com/Aditthan-07/CSK-Fan-Hub.git
-
-# Navigate into project directory
 cd CSK-Fan-Hub
-
-# Start local server on port 3000
-npm run dev
-# Or run default serve command:
-npm start
 ```
-Then open `http://localhost:3000` in your browser.
 
-### Option 2: Python Built-in Server
-```bash
-# Python 3
-python -m http.server 8000
-```
-Then open `http://localhost:8000` in your browser.
-
-### Option 3: VS Code Live Server / Direct Browser
-- Open `Index.html` directly in your browser by double-clicking the file in file explorer, OR
-- Right-click `Index.html` in VS Code and select **"Open with Live Server"**.
+### 2. Run Locally
+- **Via NPM:**
+  ```bash
+  npm run dev
+  # Runs local dev server on http://localhost:3000
+  ```
+- **Via Python:**
+  ```bash
+  python -m http.server 8000
+  ```
+- **Direct:**
+  Simply open `Index.html` in any modern web browser or launch via VS Code Live Server.
 
 ---
 
