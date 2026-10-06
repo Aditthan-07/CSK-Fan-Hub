@@ -1,28 +1,18 @@
-<!-- BANNER -->
-<div align="center">
-
-```
-██████╗███████╗██╗  ██╗    ███████╗ █████╗ ███╗   ██╗    ██╗  ██╗██╗   ██╗██████╗ 
-██╔════╝██╔════╝██║ ██╔╝    ██╔════╝██╔══██╗████╗  ██║    ██║  ██║██║   ██║██╔══██╗
-██║     ███████╗█████╔╝     █████╗  ███████║██╔██╗ ██║    ███████║██║   ██║██████╔╝
-██║     ╚════██║██╔═██╗     ██╔══╝  ██╔══██║██║╚██╗██║    ██╔══██║██║   ██║██╔══██╗
-╚██████╗███████║██║  ██╗    ██║     ██║  ██║██║ ╚████║    ██║  ██║╚██████╔╝██████╔╝
- ╚═════╝╚══════╝╚═╝  ╚═╝    ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═══╝    ╚═╝  ╚═╝ ╚═════╝ ╚═════╝ 
-```
-
 # 🏏 Chennai Super Kings | Official Fan Hub 2026
 
-**A premium, high-performance, single-page fan tribute application celebrating the Chennai Super Kings — the most successful and beloved franchise in IPL history.**
+<div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Responsive](https://img.shields.io/badge/Responsive-Design-FFD700?style=for-the-badge)
-![Vanilla JS](https://img.shields.io/badge/Vanilla-JS-yellow?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
+**A modern, lightweight single-page tribute celebrating Chennai Super Kings — the heartbeat of the Yellow Army.**
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://chennai-super-kings-fan-hub.netlify.app/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 > *"Whistle Podu! The pride of Chennai, the heartbeat of the Yellow Army."*
+
+🌐 **Live Application:** [chennai-super-kings-fan-hub.netlify.app](https://chennai-super-kings-fan-hub.netlify.app/)
 
 </div>
 
@@ -30,13 +20,7 @@
 
 ## 📌 Overview
 
-The **CSK Fan Hub** is an immersive, high-performance web experience crafted with deep affection for the Chennai Super Kings cricket team. Engineered using pure modern HTML5, CSS3, and ES6+ JavaScript, it delivers a slick, app-like responsive experience without relying on external heavy frameworks or bundlers.
-
-### 🌟 Why CSK Fan Hub?
-- **Complete Digital Tribute**: Covers the club's glorious history, iconic trophies, captaincy eras, detailed 2026 squad roster, and match scorecards.
-- **Dedicated Legend Tribute**: Features a specialized interactive career timeline for **MS Dhoni** and key franchise leaders.
-- **Interactive Multimedia**: Embedded Whistle Podu anthem player, interactive photo gallery with full-screen lightbox modal, and interactive fan feedback.
-- **Lightning Fast Performance**: Zero external JavaScript frameworks, native scroll observers, optimized CSS glassmorphism, and minimal memory footprint.
+**CSK Fan Hub** is a responsive, high-performance web application built to honor the legacy, players, and historic triumphs of the Chennai Super Kings. Built entirely with vanilla web technologies (HTML5, CSS3, ES6+ JavaScript), it delivers a fluid, app-like experience with zero external framework overhead.
 
 ---
 
