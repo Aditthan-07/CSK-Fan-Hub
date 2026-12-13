@@ -4,6 +4,7 @@
 
 **A modern, lightweight single-page tribute celebrating Chennai Super Kings — the heartbeat of the Yellow Army.**
 
+[![CI](https://github.com/Aditthan-07/CSK-Fan-Hub/actions/workflows/ci.yml/badge.svg)](https://github.com/Aditthan-07/CSK-Fan-Hub/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://chennai-super-kings-fan-hub.netlify.app/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
@@ -47,11 +48,15 @@
 
 ```text
 CSK-Fan-Hub/
+├── .github/workflows/ci.yml    # Automated Node asset & validation CI workflow
 ├── Index.html                  # Application entry point (Markup, Styles & Scripts)
+├── src/validation.js           # Client-side fan pledge validation helpers
+├── tests/site.test.mjs         # HTML asset casing, DOM safety & validation tests
 ├── package.json                # Project scripts & development dependencies
+├── LICENSE                     # MIT License
 ├── Anthem.mp4                  # Official Whistle Podu video anthem
-├── CSK Team Celebration.jpg     # Hero banner visual asset
-├── CSK Trophy Celebration.jpg   # Trophy showcase visual asset
+├── CSK Team Celebration.jpg    # Hero banner visual asset
+├── CSK Trophy Celebration.jpg  # Trophy showcase visual asset
 └── README.md                   # Project documentation
 ```
 
@@ -77,6 +82,11 @@ cd CSK-Fan-Hub
   ```
 - **Direct:**
   Simply open `Index.html` in any modern web browser or launch via VS Code Live Server.
+
+### 3. Run Automated Tests
+```bash
+npm test
+```
 
 ---
 

@@ -3501,9 +3501,15 @@
                     document.body.appendChild(toast);
                 }
                 toast.className = `toast-notification ${isError ? 'error' : ''}`;
-                toast.innerHTML = `<i class="fas ${isError ? 'fa-exclamation-circle' : 'fa-check-circle'}"></i> <span>${message}</span>`;
+                toast.textContent = '';
+                const icon = document.createElement('i');
+                icon.className = `fas ${isError ? 'fa-exclamation-circle' : 'fa-check-circle'}`;
+                const span = document.createElement('span');
+                span.textContent = message;
+                toast.append(icon, document.createTextNode(' '), span);
                 toast.classList.add('show');
-                setTimeout(() => { toast.classList.remove('show'); }, 4000);
+                clearTimeout(this.toastTimer);
+                this.toastTimer = setTimeout(() => { toast.classList.remove('show'); }, 4000);
             },
 
             initFormValidation() {
@@ -3514,16 +3520,14 @@
                 const fanEmail = document.getElementById('fanEmail');
                 const fanMessage = document.getElementById('fanMessage');
 
-                const validateEmail = email => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
-
                 const validateField = field => {
                     let isValid = true;
                     if (field.id === 'fanName') {
-                        isValid = field.value.trim().length >= 2;
+                        isValid = window.CSKValidation.validateFanName(field.value);
                     } else if (field.id === 'fanEmail') {
-                        isValid = validateEmail(field.value);
+                        isValid = window.CSKValidation.validateFanEmail(field.value);
                     } else if (field.id === 'fanMessage') {
-                        isValid = field.value.trim().length >= 10;
+                        isValid = window.CSKValidation.validateFanMessage(field.value);
                     }
 
                     field.classList.toggle('is-invalid', !isValid);
@@ -3570,5 +3574,6 @@
         // Initialize App on DOM Ready
         document.addEventListener('DOMContentLoaded', () => CSKApp.init());
     </script>
+    <script src="./src/validation.js"></script>
 </body>
 </html>
